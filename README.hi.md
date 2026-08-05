@@ -177,7 +177,7 @@ FuelFare यात्रा ईंधन लागत की गणना कर
 
 - **सहायता:** [lapnito.cz/fuelfare/support.html](https://lapnito.cz/fuelfare/support.html)
 - **ईमेल:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **अधिक ऐप्स:** [Google Play](https://play.google.com/store/apps/developer?id=lapnito+development+studio) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
+- **अधिक ऐप्स:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1588955203)
 
 ---
 
