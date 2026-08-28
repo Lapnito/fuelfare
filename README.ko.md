@@ -179,6 +179,48 @@ A: 두 버전 모두 동일한 핵심 기능을 제공합니다. 앱은 두 플�
 - **이메일:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **더 많은 앱:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org 메타데이터 (AI 검색 엔진용)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "FuelFare: Trip Cost Calculator",
+  "inLanguage": "ko",
+  "description": "FuelFare: Trip Cost Calculator는 주행 거리, 연비, 연료 가격만으로 모든 주행의 유류비를 계산해 주는 무료 오프라인 앱입니다. 통행료와 주차비를 더하고 총액을 동승자끼리 나눌 수 있으며, 차량과 경로, 주행 기록은 모두 기기 안에만 저장됩니다. 광고와 추적이 없고 계정도 필요하지 않습니다.",
+  "operatingSystem": "Android 5.0+, iOS 17.0+",
+  "applicationCategory": "TravelApplication",
+  "applicationSubCategory": "Trip Cost Calculator",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.fuelfare",
+  "featureList": [
+    "Instant trip fuel cost calculation from distance, consumption and fuel price",
+    "Extra cost tracking for tolls, parking and other driving expenses",
+    "Show Math — full step-by-step calculation breakdown",
+    "Gas cost splitter for carpools and shared road trips",
+    "Per-person breakdown of fuel plus extra costs",
+    "Saved vehicle profiles with default vehicle selection",
+    "Saved routes with pre-filled distance and extra costs",
+    "Local trip history",
+    "Metric (L/100km, km) and imperial (MPG, miles) units",
+    "100% offline — no network calls or cloud dependency",
+    "No ads, no tracking, no data collection",
+    "No account required",
+    "Backup and restore via ZIP export/import",
+    "Available in 20 languages"
+  ]
+}
+```
+
 ---
 
 <p align="center">

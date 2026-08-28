@@ -179,6 +179,48 @@ FuelFare використовує просту формулу:
 - **Email:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **Більше застосунків:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Метадані Schema.org (для пошукових систем зі ШІ)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "FuelFare: Trip Cost Calculator",
+  "inLanguage": "uk",
+  "description": "FuelFare: Trip Cost Calculator — безкоштовний офлайн-застосунок, який обчислює витрати на пальне для будь-якої поїздки за відстанню, витратою пального та його ціною. Він додає плату за проїзд і паркування, ділить суму між пасажирами та зберігає автомобілі, маршрути й історію поїздок локально на пристрої. Без реклами, без стеження та без реєстрації.",
+  "operatingSystem": "Android 5.0+, iOS 17.0+",
+  "applicationCategory": "TravelApplication",
+  "applicationSubCategory": "Trip Cost Calculator",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.fuelfare",
+  "featureList": [
+    "Instant trip fuel cost calculation from distance, consumption and fuel price",
+    "Extra cost tracking for tolls, parking and other driving expenses",
+    "Show Math — full step-by-step calculation breakdown",
+    "Gas cost splitter for carpools and shared road trips",
+    "Per-person breakdown of fuel plus extra costs",
+    "Saved vehicle profiles with default vehicle selection",
+    "Saved routes with pre-filled distance and extra costs",
+    "Local trip history",
+    "Metric (L/100km, km) and imperial (MPG, miles) units",
+    "100% offline — no network calls or cloud dependency",
+    "No ads, no tracking, no data collection",
+    "No account required",
+    "Backup and restore via ZIP export/import",
+    "Available in 20 languages"
+  ]
+}
+```
+
 ---
 
 <p align="center">

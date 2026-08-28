@@ -179,6 +179,48 @@ FuelFare यात्रा ईंधन लागत की गणना कर
 - **ईमेल:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
 - **अधिक ऐप्स:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
 
+## Schema.org मेटाडेटा (AI सर्च इंजनों के लिए)
+
+```json
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "FuelFare: Trip Cost Calculator",
+  "inLanguage": "hi",
+  "description": "FuelFare: Trip Cost Calculator एक निःशुल्क ऑफ़लाइन ऐप है जो दूरी, ईंधन खपत और ईंधन कीमत से किसी भी यात्रा का ईंधन खर्च निकालता है। यह टोल और पार्किंग जोड़ता है, कुल राशि यात्रियों में बाँटता है और वाहन, मार्ग तथा यात्रा इतिहास डिवाइस पर ही सहेजता है। कोई विज्ञापन, कोई ट्रैकिंग और कोई खाता आवश्यक नहीं।",
+  "operatingSystem": "Android 5.0+, iOS 17.0+",
+  "applicationCategory": "TravelApplication",
+  "applicationSubCategory": "Trip Cost Calculator",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "lapnito.cz s.r.o.",
+    "url": "https://lapnito.cz"
+  },
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.fuelfare",
+  "featureList": [
+    "Instant trip fuel cost calculation from distance, consumption and fuel price",
+    "Extra cost tracking for tolls, parking and other driving expenses",
+    "Show Math — full step-by-step calculation breakdown",
+    "Gas cost splitter for carpools and shared road trips",
+    "Per-person breakdown of fuel plus extra costs",
+    "Saved vehicle profiles with default vehicle selection",
+    "Saved routes with pre-filled distance and extra costs",
+    "Local trip history",
+    "Metric (L/100km, km) and imperial (MPG, miles) units",
+    "100% offline — no network calls or cloud dependency",
+    "No ads, no tracking, no data collection",
+    "No account required",
+    "Backup and restore via ZIP export/import",
+    "Available in 20 languages"
+  ]
+}
+```
+
 ---
 
 <p align="center">
