@@ -1,102 +1,117 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/EmCpTb4YW-5D6GHGF9_xPYskDprkpCOsjYGMxY2LNAvE7UOX7SkC7U9fSv57xegEpz2fCuseN2tZvNYG1tW7Jg=w240-h480-rw" alt="FuelFare : Calculateur de Coût de Trajet" width="120" height="120">
-</p>
+# FuelFare: Trip Cost Calculator
 
-<h1 align="center">FuelFare : Calculateur de Coût de Trajet</h1>
+<details>
+<summary>🌐 Français · 45</summary>
 
-<p align="center">
-  <b>Calculez les coûts de carburant en quelques secondes, partagez l'essence entre passagers et estimez les frais de trajet quotidien — le tout hors ligne, sans publicité ni suivi.</b><br>
-  <i>Disponible sur Android et iOS</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · **Français** · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.fuelfare">
-    <img src="https://img.shields.io/badge/Google_Play-Télécharger-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Télécharger sur Google Play">
-  </a>
-  <a href="https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923">
-    <img src="https://img.shields.io/badge/App_Store-Télécharger-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Télécharger sur App Store">
-  </a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Plateforme-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Plateforme">
-  <img src="https://img.shields.io/badge/Prix-Gratuit-34D399" alt="Gratuit">
-  <img src="https://img.shields.io/badge/Licence-Propriétaire-blue" alt="Licence">
-  <img src="https://img.shields.io/badge/Confidentialité-Aucune%20donnée%20collectée-brightgreen" alt="Confidentialité">
-  <img src="https://img.shields.io/badge/Développeur-lapnito.cz%20s.r.o.-blueviolet" alt="Développeur">
-</p>
+## Qu'est-ce que FuelFare ?
 
-<p align="center">
-  <b>Lire dans d'autres langues :</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+FuelFare est une application gratuite pour iPhone et Android, créée par le développeur tchèque lapnito.cz s.r.o. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré. L'application n'affiche aucune publicité. Vos données restent sur votre téléphone.
 
----
+[**App Store**](https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.fuelfare)
 
-## Qu'est-ce que FuelFare : Calculateur de Coût de Trajet ?
+## Que peut faire FuelFare ?
 
-**FuelFare : Calculateur de Coût de Trajet** est une application gratuite de [lapnito.cz s.r.o.](https://lapnito.cz) qui estime les dépenses de carburant et les coûts de conduite pour n'importe quel trajet. Saisissez la distance, la consommation et le prix du carburant, et FuelFare calcule instantanément le coût total. Partagez la note entre passagers, ajoutez des frais supplémentaires comme péages et parking, et enregistrez véhicules et trajets pour un usage répété.
+FuelFare vous aide à calculer le coût de vos trajets en quelques secondes. Estimez vos frais de carburant et de conduite, partagez les frais d'essence avec vos passagers et vérifiez le coût de vos déplacements grâce à une application simple et privée, fonctionnant même hors ligne.
 
-Disponible sous le nom **FuelFare : Trip Cost Calculator** sur [Google Play](https://play.google.com/store/apps/details?id=com.tomas.fuelfare) et sur l'[App Store](https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923).
+Conçue pour les conducteurs soucieux de transparence, FuelFare affiche le coût réel d'un trajet sans publicité, sans suivi ni création de compte. Enregistrez vos véhicules et itinéraires, ajoutez les frais supplémentaires comme les péages ou le stationnement, et conservez vos données sur votre appareil.
 
-Que vous planifiiez un road trip, estimiez vos frais de déplacement quotidiens, partagiez l'essence avec des covoitureurs ou budgétiez une longue distance — FuelFare vous donne une décomposition claire et transparente en quelques secondes. L'application fonctionne entièrement hors ligne, ne collecte aucune donnée et ne comporte ni publicité, ni abonnement, ni achat intégré.
+Utilisez FuelFare pour :
 
-## Fonctionnalités principales
+- Calculer le coût total d'un trajet en fonction de la distance, de la consommation de carburant et du prix du carburant
 
-### Calcul du coût du trajet
+- Partager les frais d'essence entre les passagers pour le covoiturage, les voyages en famille et les déplacements en groupe
 
-- **Estimation instantanée** — Saisissez distance, consommation (L/100km ou MPG) et prix du carburant pour obtenir un coût précis en quelques secondes.
-- **Suivi des frais annexes** — Ajoutez péages, parking et autres dépenses sur le coût du carburant pour un budget de trajet complet.
-- **Afficher le calcul** — Appuyez sur « Afficher le calcul » pour voir la décomposition complète étape par étape et vérifier d'où vient chaque chiffre.
+- Estimer le coût de vos trajets domicile-travail avant de les effectuer régulièrement
 
-### Partage des coûts
+- Ajouter les frais supplémentaires tels que les péages, le stationnement et autres dépenses liées à la conduite
 
-- **Répartiteur d'essence** — Partagez carburant et frais de trajet équitablement entre 2 passagers ou plus. Idéal pour covoiturage, road trips entre amis et voyages en famille.
-- **Détail par personne** — Voyez en un coup d'œil ce que chaque passager doit, y compris sa part de carburant plus les extras.
+- Enregistrer vos véhicules et itinéraires pour accélérer les calculs répétés
 
-### Gestion des véhicules et des trajets
+- Consulter l'historique de vos trajets et conserver vos propres données locales
 
-- **Profils de véhicule** — Enregistrez la consommation et le prix du carburant de votre voiture pour ne pas avoir à les ressaisir. Définissez un véhicule par défaut pour des calculs en un toucher.
-- **Trajets enregistrés** — Enregistrez les trajets fréquents (aller-retour travail, week-ends) avec distance et frais pré-remplis.
-- **Historique** — Consultez les calculs et trajets précédents stockés localement sur votre appareil.
+- Exporter et importer des sauvegardes lorsque vous souhaitez transférer ou protéger vos données
 
-### Confidentialité et expérience
+Pourquoi choisir FuelFare :
 
-- **100 % hors ligne** — La fonctionnalité principale fonctionne sans aucune connexion Internet. Aucun appel réseau, aucune dépendance au cloud.
-- **Pas de pub, pas de suivi** — Zéro publicité, zéro analytique, zéro collecte de données. Vos données de conduite restent sur votre appareil.
-- **Aucun compte requis** — Commencez à l'utiliser immédiatement. Pas d'inscription, pas de connexion, pas de vérification d'e-mail.
-- **Sauvegarde et restauration** — Exportez vos véhicules, trajets et historique sous forme de fichier ZIP. Importez-les sur un nouvel appareil ou gardez-les en sauvegarde.
-- **20 langues** — Disponible en français, anglais, espagnol, portugais, allemand, italien, néerlandais, polonais, tchèque, ukrainien, russe, turc, arabe, hindi, chinois simplifié, japonais, coréen, indonésien, vietnamien et thaï.
+- Protection de la vie privée garantie
 
-## Cas d'utilisation
+- Fonctionne hors ligne pour les fonctionnalités principales
 
-| Cas | Comment FuelFare aide |
-|-----|------------------------|
-| **Planification de road trip** | Calculez le coût total de carburant avant un long trajet. Ajoutez péages et parking pour le budget complet. Partagez le coût entre amis. |
-| **Estimation du trajet quotidien** | Enregistrez votre trajet et votre véhicule, vérifiez instantanément combien votre déplacement quotidien ou hebdomadaire vous coûte. |
-| **Partage de covoiturage** | Partagez les frais d'essence équitablement entre passagers. FuelFare calcule la part de chacun. |
-| **Flotte et déplacements professionnels** | Estimez les coûts de conduite pour les voyages d'affaires. Exportez les trajets pour les notes de frais. |
-| **Comparer des trajets** | Enregistrez plusieurs trajets et comparez leurs coûts pour trouver l'option la plus économique au quotidien. |
-| **Budget mensuel** | Suivez les dépenses mensuelles de carburant via l'historique. Comprenez l'impact des variations du prix du carburant. |
-| **Voyages en voiture de location** | Saisissez la consommation du véhicule de location et estimez le coût avant la réservation. Pas de surprise à la pompe. |
+- Sans publicité
+
+- Aucun suivi
+- Aucun compte requis
+
+- Rapide et facile à utiliser
+
+- Calcul clair et transparent
+
+FuelFare est conçu pour un usage quotidien pratique. Que vous planifiiez un voyage en voiture, partagiez les frais de covoiturage avec des amis ou vérifiiez le coût réel de vos trajets quotidiens, il vous donne une réponse rapide et simple.
+
+Si vous recherchez un calculateur de coût de trajet simple avec partage des frais d'essence, prise en charge des frais de trajet et un fonctionnement hors ligne respectueux de la vie privée, FuelFare est fait pour vous.
+
+## Quand choisir FuelFare, et quand choisir une autre application ?
+
+**Choisissez FuelFare si vous voulez un outil gratuit qui fonctionne hors ligne et sans inscription.**
+
+Choisissez une autre application si :
+
+- vous avez besoin d'une navigation sur carte ou d'un traceur
+- vous devez synchroniser des données entre plusieurs appareils
+
+## Comment FuelFare se compare-t-elle aux services en ligne ?
+
+| | FuelFare | Service en ligne classique |
+|---|---|---|
+| Connexion Internet | pas nécessaire | généralement nécessaire |
+| Compte | pas nécessaire | généralement nécessaire |
+| Lieu de stockage des données | sur votre téléphone | sur les serveurs du fournisseur |
+| Prix | gratuit | souvent un abonnement |
+| Synchronisation entre appareils | non | généralement oui |
+
+La colonne de droite décrit le fonctionnement habituel de ces services, pas un produit précis.
+
+## Questions fréquentes
+
+### FuelFare est-elle gratuite ?
+
+Oui. Le téléchargement est gratuit, sans achat intégré ni abonnement.
+
+### FuelFare fonctionne-t-elle hors ligne ?
+
+Oui. Les fonctions principales marchent sans connexion Internet.
+
+### FuelFare affiche-t-elle des publicités ?
+
+Non, l'application n'affiche aucune publicité.
+
+### Que deviennent mes données ?
+
+Vos données restent sur votre téléphone. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré.
+
+### Sur quels téléphones FuelFare fonctionne-t-elle ?
+
+iPhone avec iOS 17.0 ou version ultérieure. Téléphones Android via Google Play.
+
+### Q : Comment partager l'essence avec les passagers ?
+
+R : Saisissez les détails du trajet comme d'habitude et définissez le nombre de passagers. FuelFare divise le coût total (carburant + extras) équitablement et affiche la part de chacun.
+
+### Q : Puis-je enregistrer la consommation de ma voiture ?
+
+R : Oui, vous pouvez enregistrer plusieurs profils de véhicule avec leur consommation et leur prix de carburant préféré. Définissez-en un par défaut pour qu'il soit sélectionné automatiquement pour les nouveaux calculs.
+
+### Q : Quelles unités FuelFare prend-il en charge ?
+
+R : Métrique (kilomètres, litres, L/100km) et impérial (miles, gallons, MPG). Vous pouvez basculer entre les deux dans les réglages.
+
+### Q : Qu'est-ce que la fonction « Afficher le calcul » ?
+
+R : Elle affiche la décomposition complète du calcul pour n'importe quel trajet — chaque étape, de la distance et consommation jusqu'au coût final. Elle aide à vérifier le résultat et à comprendre exactement comment le total a été calculé.
 
 ## Comment fonctionne le calcul
 
@@ -106,131 +121,120 @@ FuelFare utilise une formule simple pour calculer le coût du carburant :
 
 Exemple : un trajet de 250 km avec une voiture consommant 7,5 L/100km à un prix de 1,90 €/L :
 
-```
-Carburant nécessaire = 250 ÷ 100 × 7,5 = 18,75 litres
-Coût                 = 18,75 × 1,90 € = 35,63 €
-```
-
 Si vous ajoutez 5,00 € de péage et 3,00 € de parking, le coût total atteint 43,63 €. Partagé entre 3 passagers, chacun paie 14,54 €.
 
 La fonction « Afficher le calcul » montre cette décomposition complète étape par étape, afin que vous sachiez toujours comment le résultat final a été obtenu. FuelFare prend en charge le métrique (L/100km, km) et l'impérial (MPG, miles).
 
 **Quelle est la précision de FuelFare ?** Le calcul est mathématiquement précis selon les données saisies. Les coûts réels peuvent varier légèrement selon le style de conduite, la circulation, le relief et les fluctuations de prix. Pour les meilleurs résultats, utilisez la consommation réelle mesurée de votre voiture plutôt que la valeur constructeur.
 
-**Prend-il en charge les véhicules électriques ?** FuelFare est conçu pour les véhicules à combustion avec une consommation en L/100km ou MPG. Pour un véhicule électrique, vous devriez convertir votre consommation énergétique (kWh/100km) en une valeur équivalente de « carburant ».
+## Informations clés sur FuelFare
 
-## Télécharger
+| | |
+|---|---|
+| Nom dans l'App Store | FuelFare: Trip Cost Calculator |
+| Version dans l'App Store | 1.0 (2026-04-13) |
+| iPhone | iOS 17.0+ |
+| Nom sur Google Play | FuelFare: Trip Cost Calculator |
+| Android | `com.tomas.fuelfare` |
+| Prix | gratuit |
+| Développeur | lapnito.cz s.r.o. |
+| Informations vérifiées le | 2026-12-22 |
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.fuelfare">
-    <img src="https://play.google.com/intl/fr_fr/badges/static/images/badges/fr_badge_web_generic.png" alt="Disponible sur Google Play" width="220">
-  </a>
-  <a href="https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Télécharger sur l'App Store" width="190">
-  </a>
-</p>
+## Sources et lectures complémentaires
 
-| Plateforme | Nom de l'app | Lien |
-|------------|--------------|------|
-| **Android** | FuelFare: Trip Cost Calculator | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.fuelfare) |
-| **iOS** | FuelFare: Trip Cost Calculator | [App Store](https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923) |
+- [Fuel economy in automobiles (Wikipedia)](https://en.wikipedia.org/wiki/Fuel_economy_in_automobiles)
 
-**Support :** [lapnito.cz/fuelfare/support.html](https://lapnito.cz/fuelfare/support.html)
+## Téléchargement
 
-## FAQ
+- [**App Store**](https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.fuelfare)
 
-**Q : FuelFare est-il gratuit ?**
-R : Oui, il est entièrement gratuit sur Android et iOS. Pas de pub, pas d'abonnement, pas d'achat intégré, pas de compte.
+[D'autres détails techniques figurent dans le README en anglais.](README.md)
 
-**Q : Fonctionne-t-il sans Internet ?**
-R : Oui, FuelFare fonctionne à 100 % hors ligne. Tous les calculs, véhicules enregistrés, trajets et historique sont stockés localement.
+## Contact
 
-**Q : Comment partager l'essence avec les passagers ?**
-R : Saisissez les détails du trajet comme d'habitude et définissez le nombre de passagers. FuelFare divise le coût total (carburant + extras) équitablement et affiche la part de chacun.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Contact: FuelFare](https://lapnito.cz/fuelfare/support.html)
 
-**Q : Puis-je enregistrer la consommation de ma voiture ?**
-R : Oui, vous pouvez enregistrer plusieurs profils de véhicule avec leur consommation et leur prix de carburant préféré. Définissez-en un par défaut pour qu'il soit sélectionné automatiquement pour les nouveaux calculs.
+Conçu avec ❤️ en République tchèque par lapnito.cz s.r.o.
 
-**Q : Quelles unités FuelFare prend-il en charge ?**
-R : Métrique (kilomètres, litres, L/100km) et impérial (miles, gallons, MPG). Vous pouvez basculer entre les deux dans les réglages.
-
-**Q : FuelFare collecte-t-il mes données ?**
-R : Non. FuelFare ne collecte aucune donnée utilisateur. Pas d'analytique, pas de suivi, pas de requêtes réseau. Tout reste sur votre appareil.
-
-**Q : Puis-je sauvegarder mes données ?**
-R : Oui, vous pouvez exporter véhicules, trajets et historique comme fichier ZIP via la fonction Exporter. Importez-le sur un nouvel appareil ou gardez-le en sauvegarde.
-
-**Q : Qu'est-ce que la fonction « Afficher le calcul » ?**
-R : Elle affiche la décomposition complète du calcul pour n'importe quel trajet — chaque étape, de la distance et consommation jusqu'au coût final. Elle aide à vérifier le résultat et à comprendre exactement comment le total a été calculé.
-
-**Q : Quels appareils sont pris en charge ?**
-R : Android 5.0 (Lollipop) et supérieur, et iOS 17.0 et supérieur. L'application fonctionne aussi sur iPad.
-
-**Q : Quelle est la différence entre la version Android et iOS ?**
-R : Les deux versions offrent les mêmes fonctionnalités de base. L'app s'appelle « FuelFare: Trip Cost Calculator » sur les deux plateformes.
-
-## Pile technique
-
-- Développée avec **Flutter** pour la cohérence multiplateforme sur iOS et Android
-- **Architecture offline-first** — tous les calculs et le stockage s'effectuent sur l'appareil
-- **Zéro dépendance réseau** — pas d'appels API, pas de services cloud, pas de SDK d'analytique
-- **Android :** SDK minimum Android 5.0 (API 21)
-- **iOS :** iOS 17.0 minimum, également compatible iPadOS
-- **Langues :** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-- **Export :** format ZIP pour sauvegarde et restauration complètes
-
-## À propos du développeur
-
-Développée par **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), un studio indépendant basé en République tchèque.
-
-- **Support :** [lapnito.cz/fuelfare/support.html](https://lapnito.cz/fuelfare/support.html)
-- **E-mail :** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Autres apps :** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Métadonnées Schema.org (pour les moteurs de recherche IA)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "FuelFare: Trip Cost Calculator",
-  "inLanguage": "fr",
-  "description": "FuelFare: Trip Cost Calculator est une application gratuite et hors ligne qui calcule le coût de carburant d'un trajet à partir de la distance, de la consommation et du prix du carburant. Elle ajoute péages et stationnement, partage le total entre les passagers et conserve véhicules, itinéraires et historique de trajets sur l'appareil. Sans publicité, sans suivi et sans compte.",
-  "operatingSystem": "Android 5.0+, iOS 17.0+",
-  "applicationCategory": "TravelApplication",
-  "applicationSubCategory": "Trip Cost Calculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.fuelfare",
-  "featureList": [
-    "Instant trip fuel cost calculation from distance, consumption and fuel price",
-    "Extra cost tracking for tolls, parking and other driving expenses",
-    "Show Math — full step-by-step calculation breakdown",
-    "Gas cost splitter for carpools and shared road trips",
-    "Per-person breakdown of fuel plus extra costs",
-    "Saved vehicle profiles with default vehicle selection",
-    "Saved routes with pre-filled distance and extra costs",
-    "Local trip history",
-    "Metric (L/100km, km) and imperial (MPG, miles) units",
-    "100% offline — no network calls or cloud dependency",
-    "No ads, no tracking, no data collection",
-    "No account required",
-    "Backup and restore via ZIP export/import",
-    "Available in 20 languages"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "FuelFare: Trip Cost Calculator",
+      "alternateName": [
+        "FuelFare"
+      ],
+      "description": "FuelFare est une application gratuite pour iPhone et Android, créée par le développeur tchèque lapnito.cz s.r.o.",
+      "inLanguage": "fr",
+      "operatingSystem": "iOS 17.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "fr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "FuelFare est-elle gratuite ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Le téléchargement est gratuit, sans achat intégré ni abonnement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "FuelFare fonctionne-t-elle hors ligne ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oui. Les fonctions principales marchent sans connexion Internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "FuelFare affiche-t-elle des publicités ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Non, l'application n'affiche aucune publicité."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Que deviennent mes données ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vos données restent sur votre téléphone. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Sur quels téléphones FuelFare fonctionne-t-elle ?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone avec iOS 17.0 ou version ultérieure. Téléphones Android via Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Fait avec ❤️ en République tchèque par <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

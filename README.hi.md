@@ -1,98 +1,106 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/EmCpTb4YW-5D6GHGF9_xPYskDprkpCOsjYGMxY2LNAvE7UOX7SkC7U9fSv57xegEpz2fCuseN2tZvNYG1tW7Jg=w240-h480-rw" alt="FuelFare: यात्रा लागत कैलकुलेटर" width="120" height="120">
-</p>
+# FuelFare: ईंधन लागत कैलकुलेटर
 
-<h1 align="center">FuelFare: यात्रा लागत कैलकुलेटर</h1>
+<details>
+<summary>🌐 हिन्दी · 45</summary>
 
-<p align="center">
-  <b>किसी भी यात्रा की ईंधन लागत सेकंडों में गणना करें, यात्रियों के बीच पेट्रोल खर्च बाँटें, और दैनिक आवागमन लागत का अनुमान लगाएँ — सब कुछ ऑफ़लाइन, बिना विज्ञापन या ट्रैकिंग।</b><br>
-  <i>Android और iOS पर उपलब्ध</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · **हिन्दी** · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.fuelfare"><img src="https://img.shields.io/badge/Google_Play-डाउनलोड-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play से डाउनलोड करें"></a>
-  <a href="https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923"><img src="https://img.shields.io/badge/App_Store-डाउनलोड-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="App Store से डाउनलोड करें"></a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/प्लेटफ़ॉर्म-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="प्लेटफ़ॉर्म">
-  <img src="https://img.shields.io/badge/कीमत-मुफ़्त-34D399" alt="मुफ़्त">
-  <img src="https://img.shields.io/badge/लाइसेंस-प्रोप्राइटरी-blue" alt="लाइसेंस">
-  <img src="https://img.shields.io/badge/गोपनीयता-कोई%20डेटा%20नहीं-brightgreen" alt="गोपनीयता">
-  <img src="https://img.shields.io/badge/डेवलपर-lapnito.cz%20s.r.o.-blueviolet" alt="डेवलपर">
-</p>
+## FuelFare क्या है?
 
-<p align="center">
-  <b>अन्य भाषाओं में पढ़ें:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+FuelFare, चेक डेवलपर lapnito.cz s.r.o. का iPhone और Android के लिए एक मुफ़्त ऐप है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है। ऐप विज्ञापन नहीं दिखाता। आपका डेटा आपके फ़ोन पर ही रहता है।
 
----
+[**App Store**](https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.fuelfare)
 
-## FuelFare: यात्रा लागत कैलकुलेटर क्या है?
+## FuelFare क्या कर सकता है?
 
-**FuelFare: यात्रा लागत कैलकुलेटर** [lapnito.cz s.r.o.](https://lapnito.cz) द्वारा बनाया गया एक मुफ़्त ऐप है जो किसी भी यात्रा के ईंधन खर्च और ड्राइविंग लागत का अनुमान लगाता है। दूरी, ईंधन खपत और ईंधन की कीमत दर्ज करें, और FuelFare तुरंत कुल लागत की गणना करता है। यात्रियों के बीच बिल बाँटें, टोल और पार्किंग जैसे अतिरिक्त खर्चे जोड़ें, और बार-बार उपयोग के लिए वाहन और मार्ग सहेजें।
+FuelFare आपको कुछ ही सेकंड में यात्रा की लागत निकालने में मदद करता है। ईंधन और ड्राइविंग खर्च का अनुमान लगाएँ, यात्रियों के बीच ईंधन खर्च बाँटें, और एक सरल, निजी, ऑफलाइन ऐप के साथ रोज़ाना सफर की लागत देखें।
 
-[Google Play](https://play.google.com/store/apps/details?id=com.tomas.fuelfare) और [App Store](https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923) पर **FuelFare: Trip Cost Calculator** के रूप में उपलब्ध।
+FuelFare उन ड्राइवरों के लिए बनाया गया है जो साफ़ और भरोसेमंद जानकारी चाहते हैं। यह ऐप बिना विज्ञापन, ट्रैकिंग या अकाउंट सेटअप के किसी यात्रा की असली लागत दिखाता है। अपने वाहन और रूट सेव करें, टोल या पार्किंग जैसे अतिरिक्त खर्च जोड़ें, और अपना डेटा अपने ही डिवाइस पर रखें।
 
-चाहे आप रोड ट्रिप की योजना बना रहे हों, दैनिक आवागमन के खर्चे का अनुमान लगा रहे हों, कारपूल साझेदारों के साथ पेट्रोल पैसे बाँट रहे हों, या लंबी दूरी की ड्राइव के लिए बजट बना रहे हों — FuelFare आपको सेकंडों में स्पष्ट, पारदर्शी लागत विभाजन देता है। ऐप पूरी तरह ऑफ़लाइन काम करता है, कोई उपयोगकर्ता डेटा एकत्र नहीं करता, और इसमें कोई विज्ञापन, सदस्यता, या इन-ऐप खरीदारी नहीं है।
+FuelFare का उपयोग करें:
 
-## मुख्य विशेषताएँ
+- दूरी, ईंधन खपत और ईंधन कीमत के आधार पर यात्रा की कुल लागत निकालने के लिए
+- कारपूल, पारिवारिक यात्राओं और समूह यात्रा में यात्रियों के बीच ईंधन खर्च बाँटने के लिए
+- नियमित ड्राइव शुरू करने से पहले रोज़ाना सफर की लागत का अनुमान लगाने के लिए
+- टोल, पार्किंग या अन्य ड्राइविंग खर्च जैसे अतिरिक्त खर्च जोड़ने के लिए
+- बार-बार की गणना तेज़ करने के लिए वाहन और रूट सेव करने के लिए
+- अपनी यात्रा हिस्ट्री देखने और स्थानीय रिकॉर्ड रखने के लिए
+- डेटा को सुरक्षित रखने या दूसरे डिवाइस पर ले जाने के लिए बैकअप एक्सपोर्ट और इम्पोर्ट करने के लिए
 
-### यात्रा लागत गणना
+लोग FuelFare क्यों चुनेंगे:
 
-- **तत्काल लागत अनुमान** — दूरी, ईंधन खपत (L/100km या MPG), और ईंधन की कीमत दर्ज करें और सेकंडों में सटीक यात्रा लागत प्राप्त करें।
-- **अतिरिक्त लागत ट्रैकिंग** — पूर्ण यात्रा बजट के लिए ईंधन लागत के ऊपर टोल, पार्किंग शुल्क, और अन्य ड्राइविंग खर्चे जोड़ें।
-- **गणित दिखाएँ** — "गणित दिखाएँ" पर टैप करके पूर्ण गणना विभाजन देखें, हर चरण समझाया गया है, ताकि आप परिणाम सत्यापित कर सकें और समझ सकें कि हर संख्या कहाँ से आई है।
+- गोपनीयता को ध्यान में रखकर बनाया गया
+- मुख्य सुविधाएँ ऑफलाइन काम करती हैं
+- बिना विज्ञापन
+- बिना ट्रैकिंग
+- बिना अकाउंट
+- तेज़ और आसान उपयोग
+- साफ़ और पारदर्शी गणना
 
-### लागत विभाजन
+FuelFare रोज़मर्रा के व्यावहारिक उपयोग के लिए बनाया गया है। चाहे आप रोड ट्रिप की योजना बना रहे हों, दोस्तों के साथ ड्राइविंग खर्च बाँट रहे हों, या अपने रोज़ाना सफर की वास्तविक लागत देखना चाहते हों, यह ऐप बिना अनावश्यक जटिलता के तेज़ जवाब देता है।
 
-- **पेट्रोल लागत विभाजक** — ईंधन और यात्रा खर्चों को 2 या अधिक यात्रियों के बीच समान रूप से विभाजित करें। कारपूल, दोस्तों के साथ रोड ट्रिप और परिवारिक यात्रा के लिए उत्तम।
-- **प्रति-व्यक्ति विभाजन** — एक नज़र में देखें कि प्रत्येक यात्री कितना बकाया है, जिसमें उनका ईंधन हिस्सा और अतिरिक्त लागतें शामिल हैं।
+अगर आप ईंधन खर्च बाँटने, सफर लागत समर्थन और privacy-first ऑफलाइन व्यवहार वाला एक सरल यात्रा लागत कैलकुलेटर चाहते हैं, तो FuelFare आपके लिए बनाया गया है।
 
-### वाहन और मार्ग प्रबंधन
+## FuelFare कब चुनें और कोई दूसरा ऐप कब?
 
-- **वाहन प्रोफ़ाइल सहेजें** — अपनी कार की ईंधन खपत और ईंधन कीमत संग्रहीत करें ताकि हर बार फिर से दर्ज न करना पड़े। एक-टैप गणना के लिए डिफ़ॉल्ट वाहन सेट करें।
-- **मार्ग सहेजें** — पूर्व-भरी दूरी और अतिरिक्त लागतों के साथ अक्सर चलाए जाने वाले मार्ग (दैनिक आवागमन, सप्ताहांत यात्राएँ) सहेजें।
-- **यात्रा इतिहास** — अपने डिवाइस पर स्थानीय रूप से संग्रहीत पिछली गणनाओं और यात्रा रिकॉर्ड की समीक्षा करें।
+**अगर आपको मुफ़्त टूल चाहिए जो ऑफ़लाइन और बिना रजिस्ट्रेशन के चले, तो FuelFare चुनें।**
 
-### गोपनीयता और उपयोगकर्ता अनुभव
+दूसरा ऐप चुनें अगर:
 
-- **100% ऑफ़लाइन** — मुख्य कार्यक्षमता बिना किसी इंटरनेट कनेक्शन के काम करती है। कोई नेटवर्क कॉल नहीं, कोई क्लाउड निर्भरता नहीं।
-- **कोई विज्ञापन नहीं, कोई ट्रैकिंग नहीं** — शून्य विज्ञापन, शून्य एनालिटिक्स, शून्य डेटा संग्रह। आपका ड्राइविंग डेटा आपके डिवाइस पर रहता है।
-- **खाते की आवश्यकता नहीं** — ऐप का तुरंत उपयोग शुरू करें। कोई साइन-अप नहीं, कोई लॉगिन नहीं, कोई ईमेल सत्यापन नहीं।
-- **बैकअप और पुनर्स्थापना** — ZIP फ़ाइल के रूप में अपने वाहन, मार्ग और यात्रा इतिहास निर्यात करें। नए डिवाइस पर आयात करें या बैकअप के रूप में रखें।
-- **20 भाषाएँ** — हिन्दी, अंग्रेज़ी, स्पैनिश, पुर्तगाली, जर्मन, फ़्रेंच, इतालवी, डच, पोलिश, चेक, यूक्रेनी, रूसी, तुर्की, अरबी, सरलीकृत चीनी, जापानी, कोरियाई, इंडोनेशियाई, वियतनामी और थाई में उपलब्ध।
+- आपको नक्शे वाला नेविगेशन या चार्टप्लॉटर चाहिए
+- आपको कई डिवाइसों के बीच डेटा सिंक करना है
 
-## उपयोग के मामले
+## FuelFare ऑनलाइन सेवाओं से कैसे अलग है?
 
-| उपयोग | यह कैसे मदद करता है |
-|-------|---------------------|
-| **रोड ट्रिप योजना** | लंबी ड्राइव से पहले कुल ईंधन लागत की गणना करें। पूर्ण यात्रा बजट के लिए टोल और पार्किंग जोड़ें। दोस्तों के बीच लागत विभाजित करें। |
-| **दैनिक आवागमन अनुमान** | अपना आवागमन मार्ग और वाहन सहेजें, फिर तुरंत देखें कि आपकी दैनिक या साप्ताहिक ड्राइव में ईंधन में कितना खर्च होता है। |
-| **कारपूल लागत विभाजन** | यात्रियों के बीच पेट्रोल खर्च निष्पक्ष रूप से विभाजित करें। FuelFare प्रत्येक व्यक्ति का ईंधन हिस्सा और अतिरिक्त लागत की गणना करता है। |
-| **बेड़ा और व्यावसायिक यात्रा** | व्यावसायिक यात्राओं के लिए ड्राइविंग लागत का अनुमान लगाएँ। खर्च रिपोर्टिंग के लिए यात्रा रिकॉर्ड निर्यात करें। |
-| **मार्गों की तुलना** | कई मार्ग सहेजें और नियमित ड्राइव के लिए सबसे किफायती विकल्प खोजने के लिए उनकी ईंधन लागत की तुलना करें। |
-| **बजट और वित्त** | यात्रा इतिहास की समीक्षा करके मासिक ईंधन खर्चों को ट्रैक करें। समझें कि ईंधन की कीमतों में परिवर्तन आपके बजट को कैसे प्रभावित करते हैं। |
-| **किराए की कार यात्राएँ** | किराए की कार की ईंधन खपत दर्ज करें और किराए पर लेने से पहले यात्रा लागत का अनुमान लगाएँ। पंप पर आश्चर्य से बचें। |
+| | FuelFare | आम ऑनलाइन सेवा |
+|---|---|---|
+| इंटरनेट कनेक्शन | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| खाता | ज़रूरी नहीं | आम तौर पर ज़रूरी |
+| डेटा कहाँ रहता है | आपके फ़ोन पर | सेवा देने वाले के सर्वर पर |
+| कीमत | मुफ़्त | अक्सर सदस्यता |
+| डिवाइसों के बीच सिंक | नहीं | आम तौर पर हाँ |
+
+दायाँ कॉलम बताता है कि ऐसी सेवाएँ आम तौर पर कैसे चलती हैं, किसी एक उत्पाद के बारे में नहीं।
+
+## अक्सर पूछे जाने वाले सवाल
+
+### क्या FuelFare मुफ़्त है?
+
+हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।
+
+### क्या FuelFare ऑफ़लाइन चलता है?
+
+हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।
+
+### क्या FuelFare विज्ञापन दिखाता है?
+
+नहीं, ऐप विज्ञापन नहीं दिखाता।
+
+### मेरे डेटा का क्या होता है?
+
+आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।
+
+### FuelFare किन फ़ोनों पर चलता है?
+
+iOS 17.0 या उससे नए वर्शन वाला iPhone। Google Play से Android फ़ोन।
+
+### मैं यात्रियों के साथ पेट्रोल लागत कैसे बाँटूँ?
+
+अपनी यात्रा का विवरण सामान्य रूप से दर्ज करें, फिर यात्रियों की संख्या सेट करें। FuelFare कुल यात्रा लागत (ईंधन और कोई भी अतिरिक्त टोल जैसे) को समान रूप से विभाजित करता है और प्रत्येक व्यक्ति का हिस्सा दिखाता है।
+
+### क्या मैं अपनी कार की ईंधन खपत सहेज सकता हूँ?
+
+हाँ, आप ईंधन खपत और पसंदीदा ईंधन कीमत के साथ कई वाहन प्रोफ़ाइल सहेज सकते हैं। एक को अपना डिफ़ॉल्ट वाहन सेट करें ताकि नए गणनाओं के लिए स्वचालित रूप से चुना जाए।
+
+### FuelFare कौन सी इकाइयों का समर्थन करता है?
+
+FuelFare मीट्रिक (किलोमीटर, लीटर, L/100km) और इंपीरियल (मील, गैलन, MPG) दोनों इकाइयों का समर्थन करता है। आप ऐप सेटिंग में उनके बीच स्विच कर सकते हैं।
+
+### "गणित दिखाएँ" सुविधा क्या है?
+
+"गणित दिखाएँ" किसी भी यात्रा के लिए पूर्ण गणना विभाजन प्रदर्शित करता है — दूरी और ईंधन खपत से अंतिम लागत तक हर चरण दिखाता है। यह आपको परिणाम सत्यापित करने और ठीक से समझने में मदद करता है कि कुल कैसे गणना की गई थी।
 
 ## यात्रा लागत गणना कैसे काम करती है
 
@@ -102,127 +110,121 @@ FuelFare यात्रा ईंधन लागत की गणना कर
 
 उदाहरण के लिए, 7.5 L/100km खपत वाली कार के साथ 250 किमी की यात्रा ₹110/L की ईंधन कीमत पर:
 
-```
-आवश्यक ईंधन = 250 ÷ 100 × 7.5 = 18.75 लीटर
-ईंधन लागत   = 18.75 × ₹110 = ₹2063
-```
-
 यदि आप ₹150 टोल और ₹50 पार्किंग जोड़ते हैं, तो कुल यात्रा लागत ₹2263 हो जाती है। 3 यात्रियों के बीच विभाजित, प्रत्येक व्यक्ति ₹754 का भुगतान करता है।
 
 "गणित दिखाएँ" सुविधा इस पूरे विभाजन को चरण दर चरण प्रदर्शित करती है, ताकि आप हमेशा जान सकें कि अंतिम संख्या कैसे गणना की गई। FuelFare मीट्रिक (L/100km, किमी) और इंपीरियल (MPG, मील) दोनों इकाइयों का समर्थन करता है।
 
 **FuelFare कितना सटीक है?** आपके द्वारा प्रदान किए गए इनपुट के आधार पर गणना गणितीय रूप से सटीक है। ड्राइविंग शैली, ट्रैफ़िक, इलाके, और ईंधन कीमतों में उतार-चढ़ाव के कारण वास्तविक लागत थोड़ी भिन्न हो सकती है। सबसे सटीक परिणामों के लिए, निर्माता के रेटेड आंकड़े के बजाय अपनी कार की वास्तविक मापी गई ईंधन खपत का उपयोग करें।
 
-**क्या यह इलेक्ट्रिक वाहनों के लिए है?** FuelFare L/100km या MPG में ईंधन खपत का उपयोग करके दहन इंजन वाहनों के लिए डिज़ाइन किया गया है। इलेक्ट्रिक वाहनों के लिए, आपको अपनी ऊर्जा खपत (kWh/100km) को एक समकक्ष "ईंधन" आंकड़े में बदलना होगा।
+## FuelFare के बारे में तथ्य
+
+| | |
+|---|---|
+| App Store में नाम | FuelFare: ईंधन लागत कैलकुलेटर |
+| App Store में वर्शन | 1.0 (2026-04-13) |
+| iPhone | iOS 17.0+ |
+| Google Play पर नाम | FuelFare: Trip Cost Calculator |
+| Android | `com.tomas.fuelfare` |
+| कीमत | मुफ़्त |
+| डेवलपर | lapnito.cz s.r.o. |
+| तथ्य जाँचने की तारीख | 2026-12-22 |
+
+## स्रोत और आगे पढ़ें
+
+- [Fuel economy in automobiles (Wikipedia)](https://en.wikipedia.org/wiki/Fuel_economy_in_automobiles)
 
 ## डाउनलोड
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.fuelfare"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Google Play पर पाएँ" width="220"></a>
-  <a href="https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store से डाउनलोड करें" width="190"></a>
-</p>
+- [**App Store**](https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.fuelfare)
 
-| प्लेटफ़ॉर्म | ऐप नाम | लिंक |
-|-------------|--------|------|
-| **Android** | FuelFare: Trip Cost Calculator | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.fuelfare) |
-| **iOS** | FuelFare: Trip Cost Calculator | [App Store](https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923) |
+[ज़्यादा तकनीकी जानकारी अंग्रेज़ी README में है।](README.md)
 
-**सहायता:** [lapnito.cz/fuelfare/support.html](https://lapnito.cz/fuelfare/support.html)
+## संपर्क
 
-## अक्सर पूछे जाने वाले सवाल
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [संपर्क: FuelFare](https://lapnito.cz/fuelfare/support.html)
 
-**प्र: क्या FuelFare मुफ़्त है?**
-उ: हाँ, FuelFare Android और iOS दोनों पर पूरी तरह मुफ़्त है। कोई विज्ञापन नहीं, कोई सदस्यता नहीं, कोई इन-ऐप खरीदारी नहीं, और कोई खाता आवश्यक नहीं।
+lapnito.cz s.r.o. ने चेकिया में ❤️ से बनाया
 
-**प्र: क्या यह इंटरनेट के बिना काम करता है?**
-उ: हाँ, FuelFare पूरी तरह ऑफ़लाइन काम करता है। सभी गणनाएँ, सहेजे गए वाहन, मार्ग, और यात्रा इतिहास आपके डिवाइस पर स्थानीय रूप से संग्रहीत हैं।
-
-**प्र: मैं यात्रियों के साथ पेट्रोल लागत कैसे बाँटूँ?**
-उ: अपनी यात्रा का विवरण सामान्य रूप से दर्ज करें, फिर यात्रियों की संख्या सेट करें। FuelFare कुल यात्रा लागत (ईंधन और कोई भी अतिरिक्त टोल जैसे) को समान रूप से विभाजित करता है और प्रत्येक व्यक्ति का हिस्सा दिखाता है।
-
-**प्र: क्या मैं अपनी कार की ईंधन खपत सहेज सकता हूँ?**
-उ: हाँ, आप ईंधन खपत और पसंदीदा ईंधन कीमत के साथ कई वाहन प्रोफ़ाइल सहेज सकते हैं। एक को अपना डिफ़ॉल्ट वाहन सेट करें ताकि नए गणनाओं के लिए स्वचालित रूप से चुना जाए।
-
-**प्र: FuelFare कौन सी इकाइयों का समर्थन करता है?**
-उ: FuelFare मीट्रिक (किलोमीटर, लीटर, L/100km) और इंपीरियल (मील, गैलन, MPG) दोनों इकाइयों का समर्थन करता है। आप ऐप सेटिंग में उनके बीच स्विच कर सकते हैं।
-
-**प्र: क्या FuelFare मेरा डेटा एकत्र करता है?**
-उ: नहीं। FuelFare कोई उपयोगकर्ता डेटा एकत्र नहीं करता है। कोई एनालिटिक्स नहीं, कोई ट्रैकिंग नहीं, और कोई नेटवर्क अनुरोध नहीं। सब कुछ आपके डिवाइस पर रहता है।
-
-**प्र: क्या मैं अपने डेटा का बैकअप ले सकता हूँ?**
-उ: हाँ, आप निर्यात सुविधा का उपयोग करके अपने सभी वाहनों, मार्गों और यात्रा इतिहास को ZIP फ़ाइल के रूप में निर्यात कर सकते हैं। इसे नए डिवाइस पर आयात करें या बैकअप के रूप में रखें।
-
-**प्र: "गणित दिखाएँ" सुविधा क्या है?**
-उ: "गणित दिखाएँ" किसी भी यात्रा के लिए पूर्ण गणना विभाजन प्रदर्शित करता है — दूरी और ईंधन खपत से अंतिम लागत तक हर चरण दिखाता है। यह आपको परिणाम सत्यापित करने और ठीक से समझने में मदद करता है कि कुल कैसे गणना की गई थी।
-
-**प्र: कौन से डिवाइस समर्थित हैं?**
-उ: Android 5.0 (Lollipop) और उससे ऊपर, और iOS 17.0 और उससे ऊपर। ऐप iPad पर भी चलता है।
-
-**प्र: Android और iOS संस्करणों में क्या अंतर है?**
-उ: दोनों संस्करण समान मुख्य कार्यक्षमता प्रदान करते हैं। ऐप को दोनों प्लेटफ़ॉर्म पर "FuelFare: Trip Cost Calculator" कहा जाता है।
-
-## तकनीक
-
-- iOS और Android पर क्रॉस-प्लेटफ़ॉर्म संगति के लिए **Flutter** के साथ निर्मित
-- **ऑफ़लाइन-फ़र्स्ट आर्किटेक्चर** — सभी गणनाएँ और डेटा भंडारण डिवाइस पर होते हैं
-- **शून्य नेटवर्क निर्भरताएँ** — कोई API कॉल नहीं, कोई क्लाउड सेवाएँ नहीं, कोई एनालिटिक्स SDK नहीं
-- **Android:** न्यूनतम SDK Android 5.0 (API 21)
-- **iOS:** न्यूनतम iOS 17.0, iPadOS के साथ भी संगत
-- **भाषाएँ:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-- **डेटा निर्यात:** पूर्ण बैकअप और पुनर्स्थापना के लिए ZIP प्रारूप
-
-## डेवलपर के बारे में
-
-**[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio) द्वारा निर्मित, चेक गणराज्य में स्थित एक इंडी डेवलपमेंट स्टूडियो।
-
-- **सहायता:** [lapnito.cz/fuelfare/support.html](https://lapnito.cz/fuelfare/support.html)
-- **ईमेल:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **अधिक ऐप्स:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org मेटाडेटा (AI सर्च इंजनों के लिए)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "FuelFare: Trip Cost Calculator",
-  "inLanguage": "hi",
-  "description": "FuelFare: Trip Cost Calculator एक निःशुल्क ऑफ़लाइन ऐप है जो दूरी, ईंधन खपत और ईंधन कीमत से किसी भी यात्रा का ईंधन खर्च निकालता है। यह टोल और पार्किंग जोड़ता है, कुल राशि यात्रियों में बाँटता है और वाहन, मार्ग तथा यात्रा इतिहास डिवाइस पर ही सहेजता है। कोई विज्ञापन, कोई ट्रैकिंग और कोई खाता आवश्यक नहीं।",
-  "operatingSystem": "Android 5.0+, iOS 17.0+",
-  "applicationCategory": "TravelApplication",
-  "applicationSubCategory": "Trip Cost Calculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.fuelfare",
-  "featureList": [
-    "Instant trip fuel cost calculation from distance, consumption and fuel price",
-    "Extra cost tracking for tolls, parking and other driving expenses",
-    "Show Math — full step-by-step calculation breakdown",
-    "Gas cost splitter for carpools and shared road trips",
-    "Per-person breakdown of fuel plus extra costs",
-    "Saved vehicle profiles with default vehicle selection",
-    "Saved routes with pre-filled distance and extra costs",
-    "Local trip history",
-    "Metric (L/100km, km) and imperial (MPG, miles) units",
-    "100% offline — no network calls or cloud dependency",
-    "No ads, no tracking, no data collection",
-    "No account required",
-    "Backup and restore via ZIP export/import",
-    "Available in 20 languages"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "FuelFare: ईंधन लागत कैलकुलेटर",
+      "alternateName": [
+        "FuelFare",
+        "FuelFare: Trip Cost Calculator"
+      ],
+      "description": "FuelFare, चेक डेवलपर lapnito.cz s.r.o. का iPhone और Android के लिए एक मुफ़्त ऐप है।",
+      "inLanguage": "hi",
+      "operatingSystem": "iOS 17.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "hi",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "क्या FuelFare मुफ़्त है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। डाउनलोड मुफ़्त है, ऐप में खरीदारी या सदस्यता नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या FuelFare ऑफ़लाइन चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "हाँ। मुख्य सुविधाएँ इंटरनेट कनेक्शन के बिना चलती हैं।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "क्या FuelFare विज्ञापन दिखाता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "नहीं, ऐप विज्ञापन नहीं दिखाता।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "मेरे डेटा का क्या होता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "आपका डेटा आपके फ़ोन पर ही रहता है। यह इंटरनेट कनेक्शन के बिना चलता है और खाते की ज़रूरत नहीं है। ऐप में कोई खरीदारी नहीं है।"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "FuelFare किन फ़ोनों पर चलता है?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iOS 17.0 या उससे नए वर्शन वाला iPhone। Google Play से Android फ़ोन।"
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>चेक गणराज्य में ❤️ के साथ <a href="https://lapnito.cz">lapnito.cz s.r.o.</a> द्वारा बनाया गया</sub>
-</p>
+</details>

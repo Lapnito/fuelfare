@@ -1,98 +1,106 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/EmCpTb4YW-5D6GHGF9_xPYskDprkpCOsjYGMxY2LNAvE7UOX7SkC7U9fSv57xegEpz2fCuseN2tZvNYG1tW7Jg=w240-h480-rw" alt="FuelFare: Kalkulator Biaya Perjalanan" width="120" height="120">
-</p>
+# Bagi Bensin & Biaya Komuter (FuelFare)
 
-<h1 align="center">FuelFare: Kalkulator Biaya Perjalanan</h1>
+<details>
+<summary>🌐 Bahasa Indonesia · 45</summary>
 
-<p align="center">
-  <b>Hitung biaya bahan bakar perjalanan apa pun dalam hitungan detik, bagi biaya bensin dengan penumpang, dan perkirakan biaya komuter harian — semuanya offline, tanpa iklan atau pelacakan.</b><br>
-  <i>Tersedia di Android dan iOS</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · [Deutsch](README.de.md) · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · **Bahasa Indonesia** · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.fuelfare"><img src="https://img.shields.io/badge/Google_Play-Unduh-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Unduh di Google Play"></a>
-  <a href="https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923"><img src="https://img.shields.io/badge/App_Store-Unduh-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Unduh di App Store"></a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Platform">
-  <img src="https://img.shields.io/badge/Harga-Gratis-34D399" alt="Gratis">
-  <img src="https://img.shields.io/badge/Lisensi-Proprietari-blue" alt="Lisensi">
-  <img src="https://img.shields.io/badge/Privasi-Tanpa%20Pengumpulan%20Data-brightgreen" alt="Privasi">
-  <img src="https://img.shields.io/badge/Pengembang-lapnito.cz%20s.r.o.-blueviolet" alt="Pengembang">
-</p>
+## Apa itu FuelFare?
 
-<p align="center">
-  <b>Baca dalam bahasa lain:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.de.md">Deutsch</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+FuelFare adalah aplikasi gratis untuk iPhone dan Android dari pengembang Ceko lapnito.cz s.r.o. Aplikasi ini berfungsi tanpa koneksi internet dan tidak memerlukan akun. Tidak ada pembelian dalam aplikasi. Aplikasi tidak menampilkan iklan. Data Anda tetap di ponsel Anda.
 
----
+[**App Store**](https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.fuelfare)
 
-## Apa itu FuelFare: Kalkulator Biaya Perjalanan?
+## Apa yang bisa dilakukan FuelFare?
 
-**FuelFare: Kalkulator Biaya Perjalanan** adalah aplikasi gratis dari [lapnito.cz s.r.o.](https://lapnito.cz) yang memperkirakan biaya bahan bakar dan biaya mengemudi untuk perjalanan apa pun. Masukkan jarak, konsumsi bahan bakar, dan harga bahan bakar, dan FuelFare akan langsung menghitung biaya total. Bagi tagihan di antara penumpang, tambahkan biaya ekstra seperti tol dan parkir, dan simpan kendaraan serta rute untuk penggunaan berulang.
+FuelFare membantu Anda menghitung biaya perjalanan dalam hitungan detik. Perkirakan biaya bahan bakar dan berkendara, bagi biaya bensin dengan penumpang, dan cek biaya komuter dengan aplikasi privat sederhana yang bekerja secara offline.
 
-Tersedia sebagai **FuelFare: Trip Cost Calculator** di [Google Play](https://play.google.com/store/apps/details?id=com.tomas.fuelfare) dan [App Store](https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923).
+Dibuat untuk pengemudi yang menginginkan kejelasan, FuelFare menampilkan biaya perjalanan yang sebenarnya tanpa iklan, pelacakan, atau pembuatan akun. Simpan kendaraan dan rute, tambahkan biaya ekstra seperti tol atau parkir, dan jaga data Anda tetap di perangkat.
 
-Apakah Anda merencanakan perjalanan jauh, memperkirakan biaya komuter harian, membagi uang bensin dengan teman berbagi tumpangan, atau menganggarkan perjalanan jarak jauh — FuelFare memberi Anda rincian biaya yang jelas dan transparan dalam hitungan detik. Aplikasi ini sepenuhnya bekerja offline, tidak mengumpulkan data pengguna, dan tidak memiliki iklan, langganan, atau pembelian dalam aplikasi.
+Gunakan FuelFare untuk:
 
-## Fitur Utama
+- menghitung total biaya perjalanan dari jarak, konsumsi bahan bakar, dan harga bahan bakar
+- membagi biaya bensin di antara penumpang untuk carpool, perjalanan keluarga, dan perjalanan kelompok
+- memperkirakan biaya komuter sebelum berkendara secara rutin
+- menambahkan biaya ekstra seperti tol, parkir, atau biaya berkendara lainnya
+- menyimpan kendaraan dan rute untuk mempercepat perhitungan berulang
+- meninjau riwayat perjalanan dan menyimpan catatan lokal Anda sendiri
+- mengekspor dan mengimpor cadangan saat Anda ingin memindahkan atau melindungi data
 
-### Penghitungan Biaya Perjalanan
+Mengapa orang akan memilih FuelFare:
 
-- **Estimasi Biaya Instan** — Masukkan jarak, konsumsi bahan bakar (L/100km atau MPG), dan harga bahan bakar untuk mendapatkan biaya perjalanan yang akurat dalam hitungan detik.
-- **Pelacakan Biaya Ekstra** — Tambahkan tol, biaya parkir, dan pengeluaran mengemudi lainnya di atas biaya bahan bakar untuk anggaran perjalanan lengkap.
-- **Tampilkan Matematika** — Ketuk "Tampilkan Matematika" untuk melihat rincian perhitungan lengkap dengan setiap langkah dijelaskan, sehingga Anda dapat memverifikasi hasil dan memahami dari mana setiap angka berasal.
+- Dirancang dengan privasi sebagai prioritas
+- Bekerja offline untuk fitur inti
+- Tanpa iklan
+- Tanpa pelacakan
+- Tanpa akun
+- Cepat dan mudah digunakan
+- Alur perhitungan yang jelas dan transparan
 
-### Pembagian Biaya
+FuelFare dirancang untuk penggunaan praktis sehari-hari. Baik saat Anda merencanakan perjalanan darat, membagi biaya berkendara dengan teman, atau ingin mengetahui biaya komuter harian yang sebenarnya, aplikasi ini memberi jawaban cepat tanpa kerumitan yang tidak perlu.
 
-- **Pembagi Biaya Bensin** — Bagi biaya bahan bakar dan perjalanan secara merata antara 2 atau lebih penumpang. Sempurna untuk berbagi tumpangan, perjalanan jauh dengan teman, dan perjalanan keluarga.
-- **Rincian Per Orang** — Lihat sekilas berapa yang harus dibayar setiap penumpang, termasuk bagian bahan bakar mereka plus biaya ekstra.
+Jika Anda mencari kalkulator biaya perjalanan yang sederhana dengan pembagian biaya bensin, dukungan biaya komuter, dan perilaku offline yang mengutamakan privasi, FuelFare dibuat untuk Anda.
 
-### Manajemen Kendaraan & Rute
+## Kapan sebaiknya memilih FuelFare, dan kapan aplikasi lain?
 
-- **Simpan Profil Kendaraan** — Simpan konsumsi bahan bakar dan harga bahan bakar mobil Anda agar tidak perlu memasukkannya setiap kali. Atur kendaraan default untuk penghitungan satu ketukan.
-- **Simpan Rute** — Simpan rute yang sering dikendarai (misalnya komuter harian, perjalanan akhir pekan) dengan jarak dan biaya ekstra yang sudah terisi.
-- **Riwayat Perjalanan** — Tinjau penghitungan sebelumnya dan catatan perjalanan yang disimpan secara lokal di perangkat Anda.
+**Pilih FuelFare jika Anda ingin alat gratis yang berfungsi offline dan tanpa pendaftaran.**
 
-### Privasi & Pengalaman Pengguna
+Pilih aplikasi lain jika:
 
-- **100% Offline** — Fungsi inti bekerja tanpa koneksi internet apa pun. Tidak ada panggilan jaringan, tidak ada ketergantungan cloud.
-- **Tanpa Iklan, Tanpa Pelacakan** — Nol iklan, nol analitik, nol pengumpulan data. Data mengemudi Anda tetap di perangkat Anda.
-- **Tidak Perlu Akun** — Mulai gunakan aplikasi segera. Tidak perlu mendaftar, login, atau verifikasi email.
-- **Cadangkan & Pulihkan** — Ekspor kendaraan, rute, dan riwayat perjalanan Anda sebagai file ZIP. Impor di perangkat baru atau simpan sebagai cadangan.
-- **20 Bahasa** — Tersedia dalam bahasa Indonesia, Inggris, Spanyol, Portugis, Jerman, Prancis, Italia, Belanda, Polandia, Ceko, Ukraina, Rusia, Turki, Arab, Hindi, Tionghoa Sederhana, Jepang, Korea, Vietnam, dan Thailand.
+- Anda memerlukan navigasi peta atau chartplotter
+- Anda perlu menyinkronkan data antara beberapa perangkat
 
-## Kasus Penggunaan
+## Apa bedanya FuelFare dengan layanan online?
 
-| Kasus | Bagaimana FuelFare Membantu |
-|-------|------------------------------|
-| **Perencanaan Perjalanan Jauh** | Hitung biaya bahan bakar total sebelum perjalanan jauh. Tambahkan tol dan parkir untuk anggaran perjalanan lengkap. Bagi biaya antar teman. |
-| **Estimasi Komuter Harian** | Simpan rute komuter dan kendaraan Anda, lalu periksa segera berapa biaya bahan bakar untuk perjalanan harian atau mingguan Anda. |
-| **Pembagian Biaya Berbagi Tumpangan** | Bagi biaya bensin secara adil di antara penumpang. FuelFare menghitung bagian bahan bakar dan ekstra setiap orang. |
-| **Armada & Perjalanan Bisnis** | Perkirakan biaya mengemudi untuk perjalanan bisnis. Ekspor catatan perjalanan untuk laporan pengeluaran. |
-| **Membandingkan Rute** | Simpan beberapa rute dan bandingkan biaya bahan bakarnya untuk menemukan opsi paling ekonomis untuk perjalanan reguler. |
-| **Anggaran & Keuangan** | Lacak pengeluaran bahan bakar bulanan dengan meninjau riwayat perjalanan. Pahami bagaimana perubahan harga bahan bakar memengaruhi anggaran Anda. |
-| **Perjalanan Mobil Sewaan** | Masukkan konsumsi bahan bakar mobil sewaan dan perkirakan biaya perjalanan sebelum menyewa. Hindari kejutan di pompa bensin. |
+| | FuelFare | Layanan online pada umumnya |
+|---|---|---|
+| Koneksi internet | tidak perlu | biasanya perlu |
+| Akun | tidak perlu | biasanya perlu |
+| Tempat data disimpan | di ponsel Anda | di server penyedia |
+| Harga | gratis | sering berlangganan |
+| Sinkronisasi antarperangkat | tidak | biasanya ya |
+
+Kolom kanan menjelaskan cara kerja umum layanan seperti itu, bukan satu produk tertentu.
+
+## Pertanyaan umum
+
+### Apakah FuelFare gratis?
+
+Ya. Unduhan gratis, tanpa pembelian dalam aplikasi dan tanpa langganan.
+
+### Apakah FuelFare berfungsi offline?
+
+Ya. Fitur utama berfungsi tanpa koneksi internet.
+
+### Apakah FuelFare menampilkan iklan?
+
+Tidak, aplikasi tidak menampilkan iklan.
+
+### Apa yang terjadi pada data saya?
+
+Data Anda tetap di ponsel Anda. Aplikasi ini berfungsi tanpa koneksi internet dan tidak memerlukan akun. Tidak ada pembelian dalam aplikasi.
+
+### Di ponsel apa saja FuelFare berfungsi?
+
+iPhone dengan iOS 17.0 atau lebih baru. Ponsel Android melalui Google Play.
+
+### Bagaimana cara saya membagi biaya bensin dengan penumpang?
+
+Masukkan detail perjalanan seperti biasa, lalu atur jumlah penumpang. FuelFare membagi total biaya perjalanan (bahan bakar plus ekstra seperti tol) secara merata dan menunjukkan bagian setiap orang.
+
+### Bisakah saya menyimpan konsumsi bahan bakar mobil saya?
+
+Ya, Anda dapat menyimpan beberapa profil kendaraan dengan konsumsi bahan bakar dan harga bahan bakar yang disukai. Atur salah satu sebagai kendaraan default Anda agar otomatis dipilih untuk penghitungan baru.
+
+### Unit apa yang didukung FuelFare?
+
+FuelFare mendukung unit metrik (kilometer, liter, L/100km) dan imperial (mil, galon, MPG). Anda dapat beralih di antara keduanya di pengaturan aplikasi.
+
+### Apa itu fitur "Tampilkan Matematika"?
+
+"Tampilkan Matematika" menampilkan rincian penghitungan lengkap untuk setiap perjalanan — menunjukkan setiap langkah dari jarak dan konsumsi bahan bakar hingga biaya akhir. Ini membantu Anda memverifikasi hasil dan memahami dengan tepat bagaimana total dihitung.
 
 ## Cara Penghitungan Biaya Perjalanan Bekerja
 
@@ -102,127 +110,121 @@ FuelFare menggunakan rumus sederhana untuk menghitung biaya bahan bakar perjalan
 
 Misalnya, perjalanan 250 km dengan mobil yang mengonsumsi 7,5 L/100km pada harga Rp 14.000/L:
 
-```
-Bahan bakar yang dibutuhkan = 250 ÷ 100 × 7,5 = 18,75 liter
-Biaya bahan bakar           = 18,75 × Rp 14.000 = Rp 262.500
-```
-
 Jika Anda menambahkan Rp 20.000 tol dan Rp 10.000 parkir, total biaya perjalanan menjadi Rp 292.500. Dibagi di antara 3 penumpang, setiap orang membayar Rp 97.500.
 
 Fitur "Tampilkan Matematika" menampilkan seluruh rincian ini langkah demi langkah, sehingga Anda selalu tahu bagaimana angka akhir dihitung. FuelFare mendukung unit metrik (L/100km, km) dan imperial (MPG, mil).
 
 **Seberapa akurat FuelFare?** Perhitungan secara matematis tepat berdasarkan input yang Anda berikan. Biaya dunia nyata mungkin sedikit berbeda karena gaya mengemudi, lalu lintas, medan, dan fluktuasi harga bahan bakar. Untuk hasil paling akurat, gunakan konsumsi bahan bakar aktual mobil Anda yang terukur daripada angka yang diberi peringkat oleh produsen.
 
-**Apakah ini memperhitungkan kendaraan listrik?** FuelFare dirancang untuk kendaraan bermesin pembakaran yang menggunakan konsumsi bahan bakar dalam L/100km atau MPG. Untuk kendaraan listrik, Anda perlu mengonversi konsumsi energi Anda (kWh/100km) ke angka "bahan bakar" yang setara.
+## Fakta tentang FuelFare
+
+| | |
+|---|---|
+| Nama di App Store | Bagi Bensin & Biaya Komuter |
+| Versi di App Store | 1.0 (2026-04-13) |
+| iPhone | iOS 17.0+ |
+| Nama di Google Play | FuelFare: Trip Cost Calculator |
+| Android | `com.tomas.fuelfare` |
+| Harga | gratis |
+| Pengembang | lapnito.cz s.r.o. |
+| Fakta diperiksa pada | 2026-12-22 |
+
+## Sumber dan bacaan lanjutan
+
+- [Fuel economy in automobiles (Wikipedia)](https://en.wikipedia.org/wiki/Fuel_economy_in_automobiles)
 
 ## Unduh
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.fuelfare"><img src="https://play.google.com/intl/id_id/badges/static/images/badges/id_badge_web_generic.png" alt="Dapatkan di Google Play" width="220"></a>
-  <a href="https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Unduh di App Store" width="190"></a>
-</p>
+- [**App Store**](https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.fuelfare)
 
-| Platform | Nama Aplikasi | Tautan |
-|----------|---------------|--------|
-| **Android** | FuelFare: Trip Cost Calculator | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.fuelfare) |
-| **iOS** | FuelFare: Trip Cost Calculator | [App Store](https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923) |
+[Detail teknis lainnya ada di README bahasa Inggris.](README.md)
 
-**Dukungan:** [lapnito.cz/fuelfare/support.html](https://lapnito.cz/fuelfare/support.html)
+## Kontak
 
-## Pertanyaan yang Sering Diajukan
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Kontak: FuelFare](https://lapnito.cz/fuelfare/support.html)
 
-**T: Apakah FuelFare gratis?**
-J: Ya, FuelFare sepenuhnya gratis di Android dan iOS. Tidak ada iklan, langganan, pembelian dalam aplikasi, dan tidak perlu akun.
+Dibuat dengan ❤️ di Ceko oleh lapnito.cz s.r.o.
 
-**T: Apakah bekerja tanpa internet?**
-J: Ya, FuelFare bekerja 100% offline. Semua penghitungan, kendaraan yang disimpan, rute, dan riwayat perjalanan disimpan secara lokal di perangkat Anda.
-
-**T: Bagaimana cara saya membagi biaya bensin dengan penumpang?**
-J: Masukkan detail perjalanan seperti biasa, lalu atur jumlah penumpang. FuelFare membagi total biaya perjalanan (bahan bakar plus ekstra seperti tol) secara merata dan menunjukkan bagian setiap orang.
-
-**T: Bisakah saya menyimpan konsumsi bahan bakar mobil saya?**
-J: Ya, Anda dapat menyimpan beberapa profil kendaraan dengan konsumsi bahan bakar dan harga bahan bakar yang disukai. Atur salah satu sebagai kendaraan default Anda agar otomatis dipilih untuk penghitungan baru.
-
-**T: Unit apa yang didukung FuelFare?**
-J: FuelFare mendukung unit metrik (kilometer, liter, L/100km) dan imperial (mil, galon, MPG). Anda dapat beralih di antara keduanya di pengaturan aplikasi.
-
-**T: Apakah FuelFare mengumpulkan data saya?**
-J: Tidak. FuelFare tidak mengumpulkan data pengguna apa pun. Tidak ada analitik, tidak ada pelacakan, dan tidak ada permintaan jaringan. Semuanya tetap di perangkat Anda.
-
-**T: Bisakah saya mencadangkan data saya?**
-J: Ya, Anda dapat mengekspor semua kendaraan, rute, dan riwayat perjalanan Anda sebagai file ZIP menggunakan fitur Ekspor. Impor di perangkat baru atau simpan sebagai cadangan.
-
-**T: Apa itu fitur "Tampilkan Matematika"?**
-J: "Tampilkan Matematika" menampilkan rincian penghitungan lengkap untuk setiap perjalanan — menunjukkan setiap langkah dari jarak dan konsumsi bahan bakar hingga biaya akhir. Ini membantu Anda memverifikasi hasil dan memahami dengan tepat bagaimana total dihitung.
-
-**T: Perangkat apa yang didukung?**
-J: Android 5.0 (Lollipop) dan di atasnya, dan iOS 17.0 dan di atasnya. Aplikasi ini juga berjalan di iPad.
-
-**T: Apa perbedaan antara versi Android dan iOS?**
-J: Kedua versi menawarkan fungsionalitas inti yang sama. Aplikasi ini disebut "FuelFare: Trip Cost Calculator" di kedua platform.
-
-## Tumpukan Teknologi
-
-- Dibangun dengan **Flutter** untuk konsistensi lintas platform di iOS dan Android
-- **Arsitektur Offline-First** — semua penghitungan dan penyimpanan data terjadi di perangkat
-- **Nol Ketergantungan Jaringan** — tidak ada panggilan API, tidak ada layanan cloud, tidak ada SDK analitik
-- **Android:** Minimum SDK Android 5.0 (API 21)
-- **iOS:** Minimum iOS 17.0, juga kompatibel dengan iPadOS
-- **Bahasa:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-- **Ekspor Data:** Format ZIP untuk pencadangan dan pemulihan lengkap
-
-## Tentang Pengembang
-
-Dibangun oleh **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), sebuah studio pengembangan indie yang berbasis di Republik Ceko.
-
-- **Dukungan:** [lapnito.cz/fuelfare/support.html](https://lapnito.cz/fuelfare/support.html)
-- **Email:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Aplikasi Lainnya:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Metadata Schema.org (untuk mesin pencari AI)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "FuelFare: Trip Cost Calculator",
-  "inLanguage": "id",
-  "description": "FuelFare: Trip Cost Calculator adalah aplikasi gratis yang bekerja offline dan menghitung biaya bahan bakar setiap perjalanan dari jarak, konsumsi bahan bakar, dan harga bahan bakar. Aplikasi ini menambahkan tol dan parkir, membagi totalnya di antara penumpang, serta menyimpan kendaraan, rute, dan riwayat perjalanan di perangkat. Tanpa iklan, tanpa pelacakan, dan tanpa akun.",
-  "operatingSystem": "Android 5.0+, iOS 17.0+",
-  "applicationCategory": "TravelApplication",
-  "applicationSubCategory": "Trip Cost Calculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.fuelfare",
-  "featureList": [
-    "Instant trip fuel cost calculation from distance, consumption and fuel price",
-    "Extra cost tracking for tolls, parking and other driving expenses",
-    "Show Math — full step-by-step calculation breakdown",
-    "Gas cost splitter for carpools and shared road trips",
-    "Per-person breakdown of fuel plus extra costs",
-    "Saved vehicle profiles with default vehicle selection",
-    "Saved routes with pre-filled distance and extra costs",
-    "Local trip history",
-    "Metric (L/100km, km) and imperial (MPG, miles) units",
-    "100% offline — no network calls or cloud dependency",
-    "No ads, no tracking, no data collection",
-    "No account required",
-    "Backup and restore via ZIP export/import",
-    "Available in 20 languages"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Bagi Bensin & Biaya Komuter",
+      "alternateName": [
+        "FuelFare",
+        "FuelFare: Trip Cost Calculator"
+      ],
+      "description": "FuelFare adalah aplikasi gratis untuk iPhone dan Android dari pengembang Ceko lapnito.cz s.r.o.",
+      "inLanguage": "id",
+      "operatingSystem": "iOS 17.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "id",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Apakah FuelFare gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Unduhan gratis, tanpa pembelian dalam aplikasi dan tanpa langganan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah FuelFare berfungsi offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ya. Fitur utama berfungsi tanpa koneksi internet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apakah FuelFare menampilkan iklan?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tidak, aplikasi tidak menampilkan iklan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Apa yang terjadi pada data saya?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Data Anda tetap di ponsel Anda. Aplikasi ini berfungsi tanpa koneksi internet dan tidak memerlukan akun. Tidak ada pembelian dalam aplikasi."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Di ponsel apa saja FuelFare berfungsi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone dengan iOS 17.0 atau lebih baru. Ponsel Android melalui Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Dibuat dengan ❤️ di Republik Ceko oleh <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>

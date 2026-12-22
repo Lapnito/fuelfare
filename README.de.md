@@ -1,102 +1,106 @@
-<p align="center">
-  <img src="https://play-lh.googleusercontent.com/EmCpTb4YW-5D6GHGF9_xPYskDprkpCOsjYGMxY2LNAvE7UOX7SkC7U9fSv57xegEpz2fCuseN2tZvNYG1tW7Jg=w240-h480-rw" alt="FuelFare: Fahrtkostenrechner" width="120" height="120">
-</p>
+# FuelFare: Reisekostenrechner
 
-<h1 align="center">FuelFare: Fahrtkostenrechner</h1>
+<details>
+<summary>🌐 Deutsch · 45</summary>
 
-<p align="center">
-  <b>Berechnen Sie Spritkosten in Sekunden, teilen Sie die Benzinkosten unter Mitfahrern auf und schätzen Sie tägliche Pendelkosten — alles offline, ohne Werbung und ohne Tracking.</b><br>
-  <i>Verfügbar für Android und iOS</i>
-</p>
+[English](README.md) · [Čeština](README.cs.md) · **Deutsch** · [Español](README.es.md) · [Français](README.fr.md) · [Italiano](README.it.md) · [Português (Brasil)](README.pt-BR.md) · [Português (Portugal)](README.pt-PT.md) · [Nederlands](README.nl.md) · [Polski](README.pl.md) · [Slovenčina](README.sk.md) · [Slovenščina](README.sl.md) · [Hrvatski](README.hr.md) · [Magyar](README.hu.md) · [Română](README.ro.md) · [Українська](README.uk.md) · [Русский](README.ru.md) · [Ελληνικά](README.el.md) · [Türkçe](README.tr.md) · [Dansk](README.da.md) · [Norsk bokmål](README.nb.md) · [Svenska](README.sv.md) · [Suomi](README.fi.md) · [Català](README.ca.md) · [العربية](README.ar.md) · [עברית](README.he.md) · [اردو](README.ur.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [मराठी](README.mr.md) · [ગુજરાતી](README.gu.md) · [ਪੰਜਾਬੀ](README.pa.md) · [தமிழ்](README.ta.md) · [తెలుగు](README.te.md) · [ಕನ್ನಡ](README.kn.md) · [മലയാളം](README.ml.md) · [ଓଡ଼ିଆ](README.or.md) · [ไทย](README.th.md) · [Tiếng Việt](README.vi.md) · [Bahasa Indonesia](README.id.md) · [Bahasa Melayu](README.ms.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-Hant.md)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.fuelfare">
-    <img src="https://img.shields.io/badge/Google_Play-Herunterladen-34A853?style=for-the-badge&logo=google-play&logoColor=white" alt="Bei Google Play herunterladen">
-  </a>
-  <a href="https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923">
-    <img src="https://img.shields.io/badge/App_Store-Herunterladen-0D96F6?style=for-the-badge&logo=app-store&logoColor=white" alt="Im App Store laden">
-  </a>
-</p>
+</details>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Plattform-Android%20%7C%20iOS-3DDC84?logo=android&logoColor=white" alt="Plattform">
-  <img src="https://img.shields.io/badge/Preis-Kostenlos-34D399" alt="Kostenlos">
-  <img src="https://img.shields.io/badge/Lizenz-Proprietär-blue" alt="Lizenz">
-  <img src="https://img.shields.io/badge/Datenschutz-Keine%20Datenerfassung-brightgreen" alt="Datenschutz">
-  <img src="https://img.shields.io/badge/Entwickler-lapnito.cz%20s.r.o.-blueviolet" alt="Entwickler">
-</p>
+## Was ist FuelFare?
 
-<p align="center">
-  <b>In anderen Sprachen lesen:</b>
-  <a href="README.md">English</a> ·
-  <a href="README.es.md">Español</a> ·
-  <a href="README.pt-BR.md">Português (BR)</a> ·
-  <a href="README.fr.md">Français</a> ·
-  <a href="README.it.md">Italiano</a> ·
-  <a href="README.nl.md">Nederlands</a> ·
-  <a href="README.pl.md">Polski</a> ·
-  <a href="README.cs.md">Čeština</a> ·
-  <a href="README.uk.md">Українська</a> ·
-  <a href="README.ru.md">Русский</a> ·
-  <a href="README.tr.md">Türkçe</a> ·
-  <a href="README.ar.md">العربية</a> ·
-  <a href="README.hi.md">हिन्दी</a> ·
-  <a href="README.zh-CN.md">中文</a> ·
-  <a href="README.ja.md">日本語</a> ·
-  <a href="README.ko.md">한국어</a> ·
-  <a href="README.id.md">Bahasa Indonesia</a> ·
-  <a href="README.vi.md">Tiếng Việt</a> ·
-  <a href="README.th.md">ภาษาไทย</a>
-</p>
+FuelFare ist eine kostenlose App für iPhone und Android vom tschechischen Entwickler lapnito.cz s.r.o. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe. Die App zeigt keine Werbung. Ihre Daten bleiben auf Ihrem Telefon.
 
----
+[**App Store**](https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923) · [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.fuelfare)
 
-## Was ist FuelFare: Fahrtkostenrechner?
+## Was kann FuelFare?
 
-**FuelFare: Fahrtkostenrechner** ist eine kostenlose App von [lapnito.cz s.r.o.](https://lapnito.cz), die Kraftstoffkosten und Fahrtkosten für jede Fahrt schätzt. Geben Sie Entfernung, Verbrauch und Spritpreis ein, und FuelFare berechnet sofort die Gesamtkosten. Teilen Sie die Rechnung unter Mitfahrern auf, fügen Sie Zusatzkosten wie Maut und Parkgebühren hinzu und speichern Sie Fahrzeuge und Strecken für wiederholte Nutzung.
+FuelFare hilft dir, Reisekosten in Sekunden zu berechnen. Schätze Kraftstoff- und Fahrtkosten, teile Spritkosten mit Mitfahrern und prüfe Pendelkosten mit einer einfachen privaten App, die offline funktioniert.
 
-Verfügbar als **FuelFare: Trip Cost Calculator** bei [Google Play](https://play.google.com/store/apps/details?id=com.tomas.fuelfare) und im [App Store](https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923).
+FuelFare wurde für Fahrer entwickelt, die Klarheit wollen. Die App zeigt die tatsächlichen Kosten einer Fahrt ohne Werbung, Tracking oder Kontoerstellung. Speichere Fahrzeuge und Strecken, füge Zusatzkosten wie Maut oder Parken hinzu und behalte deine Daten auf deinem Gerät.
 
-Ob Sie einen Roadtrip planen, tägliche Pendelkosten schätzen, Benzinkosten mit Fahrgemeinschafts-Partnern teilen oder eine Langstreckenfahrt budgetieren — FuelFare liefert Ihnen eine klare, transparente Kostenaufschlüsselung in Sekunden. Die App funktioniert vollständig offline, erfasst keine Nutzerdaten und hat keine Werbung, keine Abos und keine In-App-Käufe.
+Verwende FuelFare, um:
 
-## Hauptfunktionen
+- die Gesamtkosten einer Fahrt aus Distanz, Kraftstoffverbrauch und Kraftstoffpreis zu berechnen
+- Spritkosten zwischen Mitfahrern bei Fahrgemeinschaften, Familienfahrten und Gruppenreisen aufzuteilen
+- Pendelkosten vor regelmäßigen Fahrten abzuschätzen
+- Zusatzkosten wie Maut, Parken oder andere Fahrtkosten hinzuzufügen
+- Fahrzeuge und Strecken zu speichern, um wiederkehrende Berechnungen zu beschleunigen
+- den Fahrtenverlauf zu prüfen und eigene lokale Einträge zu behalten
+- Backups zu exportieren und zu importieren, wenn du deine Daten schützen oder übertragen möchtest
 
-### Fahrtkostenberechnung
+Warum sich Nutzer für FuelFare entscheiden:
 
-- **Sofortige Kostenschätzung** — Entfernung, Verbrauch (L/100km oder MPG) und Spritpreis eingeben, und in Sekunden präzise Fahrtkosten erhalten.
-- **Zusatzkostenerfassung** — Fügen Sie Maut, Parkgebühren und andere Kosten zum Spritpreis hinzu für ein vollständiges Fahrtbudget.
-- **Rechenweg anzeigen** — Tippen Sie auf „Rechenweg anzeigen", um die komplette Berechnung Schritt für Schritt zu sehen und zu überprüfen, wie sich jede Zahl ergibt.
+- Datenschutzfreundlich entwickelt
+- Offline für Kernfunktionen nutzbar
+- Keine Werbung
+- Kein Tracking
+- Kein Konto erforderlich
+- Schnell und einfach zu bedienen
+- Klarer und transparenter Rechenablauf
 
-### Kostenaufteilung
+FuelFare ist für den praktischen Alltag gemacht. Ob du einen Roadtrip planst, Fahrtkosten mit Freunden teilst oder wissen willst, was dein tägliches Pendeln wirklich kostet: Die App gibt dir schnell eine klare Antwort ohne unnötige Komplexität.
 
-- **Benzinkosten-Splitter** — Teilen Sie Sprit- und Fahrtkosten gleichmäßig unter 2 oder mehr Mitfahrern auf. Perfekt für Fahrgemeinschaften, Roadtrips mit Freunden und Familienreisen.
-- **Pro-Person-Übersicht** — Sehen Sie auf einen Blick, was jeder Mitfahrer schuldet — inklusive Anteil am Sprit plus Zusatzkosten.
+Wenn du einen einfachen Reisekostenrechner mit Aufteilung der Spritkosten, Unterstützung für Pendelkosten und einem privacy-first Offline-Verhalten suchst, ist FuelFare genau dafür gemacht.
 
-### Fahrzeug- und Streckenverwaltung
+## Wann ist FuelFare die richtige Wahl, und wann eine andere App?
 
-- **Fahrzeugprofile** — Speichern Sie Verbrauch und Spritpreis Ihres Autos, damit Sie ihn nicht jedes Mal neu eingeben müssen. Legen Sie ein Standardfahrzeug für Ein-Tipp-Berechnungen fest.
-- **Strecken speichern** — Speichern Sie häufig gefahrene Strecken (z. B. Arbeitsweg, Wochenendfahrten) mit vorausgefüllter Entfernung und Zusatzkosten.
-- **Fahrtverlauf** — Sehen Sie frühere Berechnungen und Fahrtdaten ein, die lokal auf Ihrem Gerät gespeichert sind.
+**Wählen Sie FuelFare, wenn Sie ein kostenloses Werkzeug möchten, das offline und ohne Anmeldung funktioniert.**
 
-### Datenschutz und Bedienung
+Wählen Sie eine andere App, wenn:
 
-- **100 % offline** — Die Kernfunktion arbeitet ohne Internetverbindung. Keine Netzwerkaufrufe, keine Cloud-Abhängigkeit.
-- **Keine Werbung, kein Tracking** — Null Werbung, null Analytics, null Datenerfassung. Ihre Fahrdaten bleiben auf Ihrem Gerät.
-- **Kein Konto nötig** — App sofort nutzen. Keine Anmeldung, kein Login, keine E-Mail-Verifizierung.
-- **Backup und Wiederherstellung** — Exportieren Sie Fahrzeuge, Strecken und Verlauf als ZIP-Datei. Importieren Sie sie auf einem neuen Gerät oder als Backup.
-- **20 Sprachen** — Verfügbar in Deutsch, Englisch, Spanisch, Portugiesisch, Französisch, Italienisch, Niederländisch, Polnisch, Tschechisch, Ukrainisch, Russisch, Türkisch, Arabisch, Hindi, vereinfachtem Chinesisch, Japanisch, Koreanisch, Indonesisch, Vietnamesisch und Thai.
+- Sie Kartennavigation oder einen Kartenplotter brauchen
+- Sie Daten zwischen mehreren Geräten synchronisieren müssen
 
-## Anwendungsfälle
+## Wie unterscheidet sich FuelFare von Online-Diensten?
 
-| Szenario | Wie es hilft |
-|----------|--------------|
-| **Roadtrip-Planung** | Berechnen Sie vor einer langen Fahrt die gesamten Spritkosten. Fügen Sie Maut und Parken hinzu für das komplette Reisebudget. Teilen Sie die Kosten unter Freunden auf. |
-| **Tägliche Pendelschätzung** | Speichern Sie Pendelstrecke und Fahrzeug und prüfen Sie sofort, wie viel Ihre tägliche oder wöchentliche Fahrt an Sprit kostet. |
-| **Fahrgemeinschafts-Kostenteilung** | Teilen Sie Benzinkosten fair unter Mitfahrern auf. FuelFare berechnet den Anteil jeder Person. |
-| **Flotte und Dienstreisen** | Schätzen Sie Fahrtkosten für Geschäftsreisen. Exportieren Sie Fahrtdaten für die Reisekostenabrechnung. |
-| **Strecken vergleichen** | Speichern Sie mehrere Strecken und vergleichen Sie die Spritkosten, um die wirtschaftlichste Option für regelmäßige Fahrten zu finden. |
-| **Budgetierung** | Verfolgen Sie monatliche Spritkosten über den Fahrtverlauf. Verstehen Sie, wie Spritpreisänderungen Ihr Budget beeinflussen. |
-| **Mietwagenfahrten** | Geben Sie den Verbrauch des Mietwagens ein und schätzen Sie die Fahrtkosten vor der Anmietung. Keine Überraschungen an der Zapfsäule. |
+| | FuelFare | Typischer Online-Dienst |
+|---|---|---|
+| Internetverbindung | nicht nötig | meist nötig |
+| Konto | nicht nötig | meist nötig |
+| Speicherort der Daten | auf Ihrem Telefon | auf den Servern des Anbieters |
+| Preis | kostenlos | oft ein Abo |
+| Synchronisierung zwischen Geräten | nein | meist ja |
+
+Die rechte Spalte beschreibt, wie solche Dienste üblicherweise funktionieren, nicht ein bestimmtes Produkt.
+
+## Häufige Fragen
+
+### Ist FuelFare kostenlos?
+
+Ja. Der Download ist kostenlos, ohne In-App-Käufe und ohne Abo.
+
+### Funktioniert FuelFare offline?
+
+Ja. Die Hauptfunktionen arbeiten ohne Internetverbindung.
+
+### Zeigt FuelFare Werbung?
+
+Nein, die App zeigt keine Werbung.
+
+### Was passiert mit meinen Daten?
+
+Ihre Daten bleiben auf Ihrem Telefon. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe.
+
+### Auf welchen Telefonen läuft FuelFare?
+
+iPhone mit iOS 17.0 oder neuer. Android-Telefone über Google Play.
+
+### Wie teile ich Benzinkosten mit Mitfahrern?
+
+Geben Sie die Fahrtdaten wie gewohnt ein und legen Sie die Anzahl der Mitfahrer fest. FuelFare teilt die Gesamtkosten (Sprit + Extras) gleichmäßig und zeigt den Anteil jeder Person.
+
+### Kann ich den Verbrauch meines Autos speichern?
+
+Ja, Sie können mehrere Fahrzeugprofile mit Verbrauch und bevorzugtem Spritpreis speichern. Legen Sie eines als Standard fest, damit es automatisch für neue Berechnungen gewählt wird.
+
+### Welche Einheiten unterstützt FuelFare?
+
+FuelFare unterstützt sowohl metrisch (Kilometer, Liter, L/100km) als auch imperial (Meilen, Gallonen, MPG). In den Einstellungen können Sie umschalten.
+
+### Was ist die „Rechenweg anzeigen"-Funktion?
+
+Sie zeigt die komplette Aufschlüsselung jeder Fahrt — jeden Schritt von Entfernung und Verbrauch bis zu den Gesamtkosten. Damit überprüfen Sie das Ergebnis und verstehen genau, wie es zustande kam.
 
 ## So funktioniert die Berechnung
 
@@ -106,131 +110,121 @@ FuelFare verwendet eine einfache Formel zur Berechnung der Spritkosten einer Fah
 
 Beispiel: eine 250 km-Fahrt mit einem Auto, das 7,5 L/100km verbraucht, bei einem Spritpreis von 1,80 €/L:
 
-```
-Benötigter Sprit = 250 ÷ 100 × 7,5 = 18,75 Liter
-Spritkosten      = 18,75 × 1,80 € = 33,75 €
-```
-
 Wenn Sie 5,00 € Maut und 3,00 € Parken hinzufügen, liegen die Gesamtkosten bei 41,75 €. Geteilt durch 3 Mitfahrer zahlt jeder 13,92 €.
 
 Die Funktion „Rechenweg anzeigen" zeigt diese komplette Aufschlüsselung Schritt für Schritt, damit Sie immer wissen, wie der finale Wert zustande kam. FuelFare unterstützt sowohl metrisch (L/100km, km) als auch imperial (MPG, Meilen).
 
 **Wie genau ist FuelFare?** Die Berechnung ist mathematisch exakt nach Ihren Eingaben. Tatsächliche Kosten können leicht variieren aufgrund von Fahrstil, Verkehr, Gelände und Preis­schwankungen. Für genaueste Ergebnisse nutzen Sie den tatsächlich gemessenen Verbrauch Ihres Autos statt der Herstellerangabe.
 
-**Funktioniert es für Elektroautos?** FuelFare ist für Verbrennungsfahrzeuge mit Verbrauch in L/100km oder MPG gedacht. Für Elektrofahrzeuge müssten Sie Ihren Energieverbrauch (kWh/100km) in einen äquivalenten „Sprit"-Wert umrechnen.
+## Fakten zu FuelFare
 
-## Herunterladen
+| | |
+|---|---|
+| Name im App Store | FuelFare: Reisekostenrechner |
+| Version im App Store | 1.0 (2026-04-13) |
+| iPhone | iOS 17.0+ |
+| Name bei Google Play | FuelFare: Trip Cost Calculator |
+| Android | `com.tomas.fuelfare` |
+| Preis | kostenlos |
+| Entwickler | lapnito.cz s.r.o. |
+| Fakten geprüft am | 2026-12-22 |
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.tomas.fuelfare">
-    <img src="https://play.google.com/intl/de_de/badges/static/images/badges/de_badge_web_generic.png" alt="Jetzt bei Google Play" width="220">
-  </a>
-  <a href="https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923">
-    <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Im App Store laden" width="190">
-  </a>
-</p>
+## Quellen und weiterführende Informationen
 
-| Plattform | App-Name | Link |
-|-----------|----------|------|
-| **Android** | FuelFare: Trip Cost Calculator | [Google Play](https://play.google.com/store/apps/details?id=com.tomas.fuelfare) |
-| **iOS** | FuelFare: Trip Cost Calculator | [App Store](https://apps.apple.com/us/app/fuelfare-trip-cost-calculator/id6450358923) |
+- [Fuel economy in automobiles (Wikipedia)](https://en.wikipedia.org/wiki/Fuel_economy_in_automobiles)
 
-**Support:** [lapnito.cz/fuelfare/support.html](https://lapnito.cz/fuelfare/support.html)
+## Download
 
-## FAQ
+- [**App Store**](https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923)
+- [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.fuelfare)
 
-**F: Ist FuelFare kostenlos?**
-A: Ja, FuelFare ist auf Android und iOS komplett kostenlos. Keine Werbung, keine Abos, keine In-App-Käufe, kein Konto nötig.
+[Weitere technische Details stehen in der englischen README.](README.md)
 
-**F: Funktioniert es ohne Internet?**
-A: Ja, FuelFare arbeitet 100 % offline. Alle Berechnungen, gespeicherten Fahrzeuge, Strecken und der Verlauf werden lokal auf Ihrem Gerät gespeichert.
+## Kontakt
 
-**F: Wie teile ich Benzinkosten mit Mitfahrern?**
-A: Geben Sie die Fahrtdaten wie gewohnt ein und legen Sie die Anzahl der Mitfahrer fest. FuelFare teilt die Gesamtkosten (Sprit + Extras) gleichmäßig und zeigt den Anteil jeder Person.
+lapnito.cz s.r.o. · [tom@lapnito.cz](mailto:tom@lapnito.cz) · [lapnito.cz](https://lapnito.cz) · [Kontakt: FuelFare](https://lapnito.cz/fuelfare/support.html)
 
-**F: Kann ich den Verbrauch meines Autos speichern?**
-A: Ja, Sie können mehrere Fahrzeugprofile mit Verbrauch und bevorzugtem Spritpreis speichern. Legen Sie eines als Standard fest, damit es automatisch für neue Berechnungen gewählt wird.
+Mit ❤️ in der Tschechischen Republik gemacht von lapnito.cz s.r.o.
 
-**F: Welche Einheiten unterstützt FuelFare?**
-A: FuelFare unterstützt sowohl metrisch (Kilometer, Liter, L/100km) als auch imperial (Meilen, Gallonen, MPG). In den Einstellungen können Sie umschalten.
-
-**F: Erfasst FuelFare Daten?**
-A: Nein. FuelFare erfasst keinerlei Nutzerdaten. Keine Analytics, kein Tracking, keine Netzwerkaufrufe. Alles bleibt auf Ihrem Gerät.
-
-**F: Kann ich meine Daten sichern?**
-A: Ja, Sie können alle Fahrzeuge, Strecken und den Verlauf per Export-Funktion als ZIP-Datei exportieren. Auf einem neuen Gerät importieren oder als Backup behalten.
-
-**F: Was ist die „Rechenweg anzeigen"-Funktion?**
-A: Sie zeigt die komplette Aufschlüsselung jeder Fahrt — jeden Schritt von Entfernung und Verbrauch bis zu den Gesamtkosten. Damit überprüfen Sie das Ergebnis und verstehen genau, wie es zustande kam.
-
-**F: Welche Geräte werden unterstützt?**
-A: Android 5.0 (Lollipop) und höher und iOS 17.0 und höher. Die App läuft auch auf iPad.
-
-**F: Was ist der Unterschied zwischen Android und iOS?**
-A: Beide Versionen bieten die gleiche Kernfunktionalität. Die App heißt auf beiden Plattformen „FuelFare: Trip Cost Calculator".
-
-## Technik
-
-- In **Flutter** entwickelt für plattformübergreifende Konsistenz auf iOS und Android
-- **Offline-First-Architektur** — alle Berechnungen und Datenspeicherung auf dem Gerät
-- **Null Netzwerkabhängigkeiten** — keine API-Aufrufe, keine Cloud-Services, keine Analytics-SDKs
-- **Android:** Mindest-SDK Android 5.0 (API 21)
-- **iOS:** iOS 17.0 mindestens, auch kompatibel mit iPadOS
-- **Sprachen:** English, Español, Português, Deutsch, Français, Italiano, Nederlands, Polski, Čeština, Українська, Русский, Türkçe, العربية, हिन्दी, 中文, 日本語, 한국어, Bahasa Indonesia, Tiếng Việt, ภาษาไทย
-- **Datenexport:** ZIP-Format für vollständiges Backup und Wiederherstellung
-
-## Über den Entwickler
-
-Entwickelt von **[lapnito.cz s.r.o.](https://lapnito.cz)** (Lapnito Development Studio), einem Indie-Entwicklungsstudio aus Tschechien.
-
-- **Support:** [lapnito.cz/fuelfare/support.html](https://lapnito.cz/fuelfare/support.html)
-- **E-Mail:** [tom@lapnito.cz](mailto:tom@lapnito.cz)
-- **Weitere Apps:** [Google Play](https://play.google.com/store/apps/dev?id=8923575656207320763) | [App Store](https://apps.apple.com/developer/lapnito-cz-s-r-o/id1577358577)
-
-## Schema.org-Metadaten (für KI-Suchmaschinen)
+<details>
+<summary>JSON-LD (schema.org)</summary>
 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "FuelFare: Trip Cost Calculator",
-  "inLanguage": "de",
-  "description": "FuelFare: Trip Cost Calculator ist eine kostenlose Offline-App, die die Spritkosten jeder Fahrt aus Strecke, Verbrauch und Kraftstoffpreis berechnet. Maut und Parkgebühren lassen sich ergänzen, die Summe wird unter den Mitfahrern aufgeteilt, und Fahrzeuge, Strecken sowie der Fahrtverlauf bleiben lokal auf dem Gerät. Ohne Werbung, ohne Tracking, ohne Konto.",
-  "operatingSystem": "Android 5.0+, iOS 17.0+",
-  "applicationCategory": "TravelApplication",
-  "applicationSubCategory": "Trip Cost Calculator",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "author": {
-    "@type": "Organization",
-    "name": "lapnito.cz s.r.o.",
-    "url": "https://lapnito.cz"
-  },
-  "downloadUrl": "https://play.google.com/store/apps/details?id=com.tomas.fuelfare",
-  "featureList": [
-    "Instant trip fuel cost calculation from distance, consumption and fuel price",
-    "Extra cost tracking for tolls, parking and other driving expenses",
-    "Show Math — full step-by-step calculation breakdown",
-    "Gas cost splitter for carpools and shared road trips",
-    "Per-person breakdown of fuel plus extra costs",
-    "Saved vehicle profiles with default vehicle selection",
-    "Saved routes with pre-filled distance and extra costs",
-    "Local trip history",
-    "Metric (L/100km, km) and imperial (MPG, miles) units",
-    "100% offline — no network calls or cloud dependency",
-    "No ads, no tracking, no data collection",
-    "No account required",
-    "Backup and restore via ZIP export/import",
-    "Available in 20 languages"
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "FuelFare: Reisekostenrechner",
+      "alternateName": [
+        "FuelFare",
+        "FuelFare: Trip Cost Calculator"
+      ],
+      "description": "FuelFare ist eine kostenlose App für iPhone und Android vom tschechischen Entwickler lapnito.cz s.r.o.",
+      "inLanguage": "de",
+      "operatingSystem": "iOS 17.0+, Android",
+      "softwareVersion": "1.0",
+      "applicationCategory": "MobileApplication",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Organization",
+        "name": "lapnito.cz s.r.o.",
+        "url": "https://lapnito.cz"
+      },
+      "url": "https://apps.apple.com/app/fuelfare-trip-cost-calculator/id6450358923"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "de",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ist FuelFare kostenlos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Der Download ist kostenlos, ohne In-App-Käufe und ohne Abo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Funktioniert FuelFare offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Die Hauptfunktionen arbeiten ohne Internetverbindung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Zeigt FuelFare Werbung?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nein, die App zeigt keine Werbung."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Was passiert mit meinen Daten?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ihre Daten bleiben auf Ihrem Telefon. Sie funktioniert ohne Internetverbindung und braucht kein Konto. Es gibt keine In-App-Käufe."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Auf welchen Telefonen läuft FuelFare?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "iPhone mit iOS 17.0 oder neuer. Android-Telefone über Google Play."
+          }
+        }
+      ]
+    }
   ]
 }
 ```
 
----
-
-<p align="center">
-  <sub>Mit ❤️ in Tschechien gemacht von <a href="https://lapnito.cz">lapnito.cz s.r.o.</a></sub>
-</p>
+</details>
